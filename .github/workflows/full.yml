@@ -1,0 +1,40 @@
+name: Full-Build
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-14
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: |
+          xcodebuild -version
+          swiftc --version
+      - name: Parser tests
+        run: |
+          swiftc -O tests/parser_main.swift -o /tmp/parser_test
+          /tmp/parser_test
+      - name: Fetch CPython for iOS
+        run: |
+          set -e
+          curl -fL --retry 3 -o py.tar.gz "https://github.com/beeware/Python-Apple-support/releases/download/3.15-b3/Python-3.15-iOS-support.b3.tar.gz"
+          mkdir -p py && tar xzf py.tar.gz -C py && rm -f py.tar.gz
+          ls py
+      - name: Build IPA
+        run: |
+          chmod +x build.sh
+          ./build.sh
+      - name: Verify
+        run: |
+          file Payload/Rex.app/Rex
+          test -d Payload/Rex.app/Frameworks/Python.framework
+          test -f Payload/Rex.app/python/lib/python3.15/os.py
+          otool -L Payload/Rex.app/Rex | head -12
+          ls -la Rex-1.0.0.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Rex-ipa
+          path: Rex-1.0.0.ipa
+          if-no-files-found: error
+          retention-days: 14
