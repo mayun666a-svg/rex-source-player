@@ -5,13 +5,14 @@ cd "$(dirname "$0")"
 SDK=$(xcrun --sdk iphoneos --show-sdk-path)
 APP=Payload/Rex.app
 rm -rf Payload Rex-1.0.0.ipa
-mkdir -p "$APP/runtime" "$APP/modules"
+mkdir -p "$APP/runtime" "$APP/modules" "$APP/Frameworks"
 
-# 运行时（JS 引擎 + Python 适配器）
+# ---------- 运行时资源 ----------
 cp runtime/*.js "$APP/runtime/"
 cp runtime/pyspider.py "$APP/runtime/"
+cp runtime/pyspider.py "$APP/pyspider.py"
 
-# 内置源：文件名里的点换成下划线，避免资源查找歧义；同步改写 manifest
+# 内置 JS 源：文件名里的点换成下划线，避免资源查找歧义；同步改写 manifest
 python3 - "$APP" <<'PY'
 import json, os, shutil, sys
 app = sys.argv[1]
@@ -32,34 +33,36 @@ cp -R pyshim "$APP/pyshim"
 find "$APP/pyshim" -name "__pycache__" -type d -exec rm -rf {} + 2>/dev/null || true
 
 cp rex/Info.plist "$APP/Info.plist"
-cp icon/*.png "$APP/"
 
-/usr/libexec/PlistBuddy -c 'Add :CFBundleIcons dict' "$APP/Info.plist" 2>/dev/null || true
-/usr/libexec/PlistBuddy -c 'Add :CFBundleIcons:CFBundlePrimaryIcon dict' "$APP/Info.plist" 2>/dev/null || true
-/usr/libexec/PlistBuddy -c 'Add :CFBundleIcons:CFBundlePrimaryIcon:CFBundleIconFiles array' "$APP/Info.plist" 2>/dev/null || true
-/usr/libexec/PlistBuddy -c 'Add :CFBundleIcons:CFBundlePrimaryIcon:CFBundleIconFiles:0 string AppIcon60x60' "$APP/Info.plist" 2>/dev/null || true
-
-LINK_FLAGS=""
-if [ -d "py/Python.xcframework/ios-arm64" ]; then
-  SLICE="py/Python.xcframework/ios-arm64"
-  echo "== linking embedded CPython from $SLICE =="
-  # 标准库
-  if [ -d "$SLICE/lib" ]; then
-    mkdir -p "$APP/python"
-    cp -R "$SLICE/lib" "$APP/python/" 2>/dev/null || true
-  fi
-  if [ -f "$SLICE/python-stdlib.zip" ]; then
-    mkdir -p "$APP/python/lib"
-    cp "$SLICE/python-stdlib.zip" "$APP/python/lib/"
-  fi
-  LIBDIRS=$(find "$SLICE" -maxdepth 2 -type d -name lib | tr '\n' ' ')
-  LIBS=""
-  for d in $LIBDIRS; do LIBS="$LIBS -L$d"; done
-  LIBS="$LIBS -L$SLICE"
-  LIBS="$LIBS -lpython3.15 -lffi -lssl -lcrypto -lsqlite3 -lz -lbz2 -llzma -lmpdec -lintl"
-  LINK_FLAGS="-Xlinker -force_load -Xlinker $SLICE/libpython3.15.a $LIBS -framework CoreFoundation -framework Security -framework UIKit"
+if compgen -G "icon/*.png" > /dev/null; then
+  cp icon/*.png "$APP/"
+  /usr/libexec/PlistBuddy -c 'Add :CFBundleIcons dict' "$APP/Info.plist" 2>/dev/null || true
+  /usr/libexec/PlistBuddy -c 'Add :CFBundleIcons:CFBundlePrimaryIcon dict' "$APP/Info.plist" 2>/dev/null || true
+  /usr/libexec/PlistBuddy -c 'Add :CFBundleIcons:CFBundlePrimaryIcon:CFBundleIconFiles array' "$APP/Info.plist" 2>/dev/null || true
+  /usr/libexec/PlistBuddy -c 'Add :CFBundleIcons:CFBundlePrimaryIcon:CFBundleIconFiles:0 string AppIcon60x60' "$APP/Info.plist" 2>/dev/null || true
 fi
 
+# ---------- 内嵌 CPython（可选：py/ 存在才启用） ----------
+LINK_FLAGS=""
+if [ -d "py/Python.xcframework/ios-arm64/Python.framework" ]; then
+  echo "== embedding CPython 3.15 =="
+  cp -R "py/Python.xcframework/ios-arm64/Python.framework" "$APP/Frameworks/"
+  mkdir -p "$APP/python/lib"
+  cp -R "py/Python.xcframework/lib/python3.15" "$APP/python/lib/"
+  if [ -d "py/Python.xcframework/ios-arm64/lib-arm64/python3.15/lib-dynload" ]; then
+    cp -R "py/Python.xcframework/ios-arm64/lib-arm64/python3.15/lib-dynload" "$APP/python/lib/python3.15/"
+  fi
+  # 精简：去掉测试与字节码缓存
+  find "$APP/python" -name "__pycache__" -type d -prune -exec rm -rf {} + 2>/dev/null || true
+  rm -rf "$APP/python/lib/python3.15/test" "$APP/python/lib/python3.15/idlelib" \
+         "$APP/python/lib/python3.15/tkinter" "$APP/python/lib/python3.15/ensurepip" 2>/dev/null || true
+  codesign --force --sign - --timestamp=none "$APP/Frameworks/Python.framework"
+  LINK_FLAGS="-F py/Python.xcframework/ios-arm64 -framework Python -Xlinker -rpath -Xlinker @executable_path/Frameworks"
+else
+  echo "!! py/Python.xcframework 不存在：本包不含 Python 运行时（.py 源不可用）"
+fi
+
+# ---------- 编译 ----------
 # shellcheck disable=SC2086
 xcrun --sdk iphoneos swiftc -target arm64-apple-ios17.0 -sdk "$SDK" -swift-version 5 -O \
   rex/*.swift -o "$APP/Rex" $LINK_FLAGS
@@ -67,3 +70,4 @@ xcrun --sdk iphoneos swiftc -target arm64-apple-ios17.0 -sdk "$SDK" -swift-versi
 codesign --force --sign - "$APP"
 zip -qry Rex-1.0.0.ipa Payload
 ls -la Rex-1.0.0.ipa
+du -sh "$APP"

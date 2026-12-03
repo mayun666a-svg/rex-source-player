@@ -9,6 +9,11 @@ protocol Provider: AnyObject {
     func search(_ keyword: String) async throws -> [MediaItem]
     func detail(link: String) async throws -> DetailData
     func play(link: String) async throws -> [PlaySource]
+    func prepare() async
+}
+
+extension Provider {
+    func prepare() async { }
 }
 
 // MARK: - JS（ForwardWidget / WidgetMetadata / WeBox）
@@ -186,6 +191,8 @@ final class CMSProvider: Provider {
         if let o = jsonObject(body) { return o }
         throw AppError(message: "接口没有返回 JSON（可能是 XML 接口）")
     }
+
+    func prepare() async { await loadCategories() }
 
     func loadCategories() async {
         guard categories == nil else { return }

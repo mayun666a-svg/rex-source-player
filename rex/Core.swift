@@ -23,13 +23,17 @@ struct Source: Codable, Hashable {
     var logo: String = ""
     var note: String = ""
     var enabled: Bool = true
+    var sourceExt: String = ""                  // TVBox 站点 ext / 初始化参数
+    var headers: [String: String] = [:]         // 源自带请求头
 
-    enum CodingKeys: String, CodingKey { case id, title, kind, fileName, api, builtin, logo, note, enabled }
+    enum CodingKeys: String, CodingKey { case id, title, kind, fileName, api, builtin, logo, note, enabled, sourceExt, headers }
 
     init(id: String, title: String, kind: String = SourceKind.js.rawValue, fileName: String = "",
-         api: String = "", builtin: Bool = false, logo: String = "", note: String = "", enabled: Bool = true) {
+         api: String = "", builtin: Bool = false, logo: String = "", note: String = "", enabled: Bool = true,
+         sourceExt: String = "", headers: [String: String] = [:]) {
         self.id = id; self.title = title; self.kind = kind; self.fileName = fileName
         self.api = api; self.builtin = builtin; self.logo = logo; self.note = note; self.enabled = enabled
+        self.sourceExt = sourceExt; self.headers = headers
     }
 
     init(from decoder: Decoder) throws {
@@ -43,6 +47,8 @@ struct Source: Codable, Hashable {
         logo = (try? c.decode(String.self, forKey: .logo)) ?? ""
         note = (try? c.decode(String.self, forKey: .note)) ?? ""
         enabled = (try? c.decode(Bool.self, forKey: .enabled)) ?? true
+        sourceExt = (try? c.decode(String.self, forKey: .sourceExt)) ?? ""
+        headers = (try? c.decode([String: String].self, forKey: .headers)) ?? [:]
     }
 
     var kindEnum: SourceKind { SourceKind(rawValue: kind) ?? .js }
@@ -125,11 +131,13 @@ final class Library {
 
     private var indexURL: URL { dir.appendingPathComponent("sources.json") }
     var jsDir: URL { dir.appendingPathComponent("js", isDirectory: true) }
+    var pyDir: URL { dir.appendingPathComponent("py", isDirectory: true) }
 
     init() {
         dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("Rex", isDirectory: true)
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         try? FileManager.default.createDirectory(at: jsDir, withIntermediateDirectories: true)
+        try? FileManager.default.createDirectory(at: pyDir, withIntermediateDirectories: true)
         if let d = try? Data(contentsOf: indexURL), let s = try? JSONDecoder().decode([Source].self, from: d) {
             sources = s
         }
@@ -206,6 +214,15 @@ final class Library {
     }
 
     private func importOne(_ url: URL, title: String) async -> ([Source], [String]) {
+        let abs = url.absoluteString
+        let low = abs.lowercased()
+        if low.contains("provide/vod") || low.contains("api.php/provide") {
+            let name = title.isEmpty ? (url.host ?? "CMS 源") : title
+            let src = Source(id: "cms:" + abs, title: name, kind: SourceKind.cms.rawValue,
+                             api: abs, note: "苹果CMS JSON 接口")
+            upsert(src); save()
+            return ([src], [])
+        }
         do {
             var req = URLRequest(url: url)
             req.timeoutInterval = 30
@@ -267,7 +284,14 @@ final class Library {
                     src.enabled = true
                     upsert(src); added.append(src)
                 } else if type == 3 {
-                    failed.append(name + "：spider 类型需要 jar/py 运行时，已跳过")
+                    let ext = (s["ext"] as? String) ?? ""
+                    if ext.lowercased().hasSuffix(".py"), let eu = URL(string: ext), eu.scheme?.hasPrefix("http") == true {
+                        let r = await importOne(eu, title: name)
+                        added += r.0
+                        failed += r.1
+                    } else {
+                        failed.append(name + "：spider 需要 jar/quickjs 运行时，暂不支持")
+                    }
                 }
             }
         }
@@ -309,13 +333,23 @@ final class Library {
         return [s]
     }
 
-    private func addPython(_ text: String, title: String, api: String) throws -> [Source] {
+    static func safeModuleName(_ title: String) -> String {
+        var out = ""
+        for ch in title.lowercased() {
+            if ch.isASCII, ch.isLetter || ch.isNumber { out.append(ch) }
+            else if ch == "_" || ch == "-" { out.append("_") }
+            if out.count >= 24 { break }
+        }
+        return out.isEmpty ? "source" : out
+    }
+
+    private func addPython(_ text: String, title: String, api: String, ext: String = "") throws -> [Source] {
         guard text.contains("def ") || text.contains("class ") else { throw AppError(message: "不是有效的 Python 源") }
-        let base = (title.isEmpty ? "python" : title) + "_" + String(UUID().uuidString.prefix(6))
-        let name = base.replacingOccurrences(of: "/", with: "_") + ".py"
-        try text.write(to: jsDir.appendingPathComponent(name), atomically: true, encoding: .utf8)
+        let name = Library.safeModuleName(title.isEmpty ? "python" : title) + "_" + String(UUID().uuidString.prefix(6)) + ".py"
+        try text.write(to: pyDir.appendingPathComponent(name), atomically: true, encoding: .utf8)
         let s = Source(id: "py:" + name, title: title.isEmpty ? "Python 源" : title,
-                       kind: SourceKind.py.rawValue, fileName: name, api: api, note: "TVBox Python 源")
+                       kind: SourceKind.py.rawValue, fileName: name, api: api,
+                       note: "TVBox Python 源", sourceExt: ext)
         upsert(s)
         return [s]
     }
