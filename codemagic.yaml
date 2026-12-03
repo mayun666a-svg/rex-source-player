@@ -1,0 +1,40 @@
+# CodeMagic —— 云端 macOS 出包（免费 500 分钟/月，macOS 按 2 倍计费 ≈ 250 分钟）
+#
+# 用法：
+#  1. https://codemagic.io/signup → 用 GitHub 登录，授权仓库 mayun666a-svg/rex-source-player
+#  2. 控制台 Add application → 选 GitHub → 选仓库 → 项目类型选 "Other"
+#  3. 构建配置选 "Use codemagic.yaml from repository"
+#  4. 点 Start new build（workflow: ios-release）
+#  5. 构建完成 → Artifacts 里下载 Rex-1.0.0.ipa
+#
+# 产物未签名，需要自己重签后安装。
+
+workflows:
+  ios-release:
+    name: Rex IPA (embedded CPython)
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      xcode: latest
+      vars:
+        WITHOUT_PY: "0"        # 改成 "1" 可出精简包（约 2 分钟，不含 .py 源）
+    scripts:
+      - name: Toolchain
+        script: |
+          xcodebuild -version
+          swiftc --version
+      - name: Parser tests
+        script: |
+          swiftc -O tests/parser_main.swift -o /tmp/parser_test
+          /tmp/parser_test
+      - name: Build IPA
+        script: |
+          chmod +x build_mac.sh build.sh
+          if [ "$WITHOUT_PY" = "1" ]; then
+            NO_PY=1 ./build_mac.sh
+          else
+            ./build_mac.sh
+          fi
+          echo "SHA256:"; shasum -a 256 Rex-1.0.0.ipa
+    artifacts:
+      - Rex-1.0.0.ipa
