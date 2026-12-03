@@ -1,0 +1,27 @@
+# iOS 云编译脚本（在 Mac / Xcode Command Line Tools 上执行）
+#
+# 用法：
+#   ./build_mac.sh                # 完整包：内嵌 CPython 3.15 + 41 个内置 JS 源
+#   NO_PY=1 ./build_mac.sh        # 精简包：不含 Python 运行时（.py 源不可用）
+#
+# 需要：Xcode 或 Command Line Tools、curl、unzip、python3
+set -euo pipefail
+cd "$(dirname "$0")"
+
+PY_URL="https://github.com/beeware/Python-Apple-support/releases/download/3.15-b3/Python-3.15-iOS-support.b3.tar.gz"
+
+if [ "${NO_PY:-0}" != "1" ] && [ ! -d "py/Python.xcframework/ios-arm64/Python.framework" ]; then
+  echo "== 下载 CPython for iOS（约 40MB，首次较慢）=="
+  curl -fL --retry 3 -o py.tar.gz "$PY_URL"
+  mkdir -p py
+  tar xzf py.tar.gz -C py
+  rm -f py.tar.gz
+fi
+
+chmod +x build.sh
+./build.sh
+
+echo
+echo "== 产物 =="
+ls -la Rex-1.0.0.ipa
+shasum -a 256 Rex-1.0.0.ipa

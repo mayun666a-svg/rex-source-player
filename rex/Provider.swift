@@ -246,23 +246,7 @@ final class CMSProvider: Provider {
     }
 
     static func parseEpisodes(playFrom: String, playURL: String) -> [Episode] {
-        let groups = playURL.components(separatedBy: "$$$")
-        let names = playFrom.components(separatedBy: "$$$")
-        var out: [Episode] = []
-        for (gi, g) in groups.enumerated() {
-            let line = gi < names.count ? names[gi] : "线路\(gi + 1)"
-            for (ei, part) in g.components(separatedBy: "#").enumerated() {
-                let kv = part.components(separatedBy: "$")
-                guard kv.count >= 2 else { continue }
-                let name = kv[0].trimmingCharacters(in: .whitespaces)
-                let url = kv[1].trimmingCharacters(in: .whitespaces)
-                guard !url.isEmpty else { continue }
-                out.append(Episode(title: groups.count > 1 ? "\(line) · \(name)" : name,
-                                   link: "cmsplay:\(url)", videoURL: url, headers: [:],
-                                   season: gi + 1, number: ei + 1))
-            }
-        }
-        return out
+        ParserKit.parseCMS(playFrom: playFrom, playURL: playURL)
     }
 
     func play(link: String) async throws -> [PlaySource] {

@@ -443,3 +443,74 @@ final class History {
     }
     func clear() { UserDefaults.standard.removeObject(forKey: key) }
 }
+
+// MARK: - 静态解析工具（离线可测）
+
+enum ParserKit {
+    /// 苹果CMS 播放串：from="A$$$B"，url="第1集$http://x#第2集$http://y$$$..."
+    static func parseCMS(playFrom: String, playURL: String) -> [Episode] {
+        let groups = playURL.components(separatedBy: "$$$")
+        let names = playFrom.components(separatedBy: "$$$")
+        var out: [Episode] = []
+        for (gi, g) in groups.enumerated() {
+            let line = gi < names.count ? names[gi] : "线路\(gi + 1)"
+            for (ei, part) in g.components(separatedBy: "#").enumerated() {
+                let kv = part.components(separatedBy: "$")
+                guard kv.count >= 2 else { continue }
+                let url = kv[1].trimmingCharacters(in: .whitespaces)
+                guard !url.isEmpty else { continue }
+                out.append(Episode(title: groups.count > 1 ? "\(line) · \(kv[0])" : kv[0],
+                                   link: "cmsplay:" + url, videoURL: url, headers: [:],
+                                   season: gi + 1, number: ei + 1))
+            }
+        }
+        return out
+    }
+
+    /// M3U / TXT 直播源 → [(分组, 条目)]
+    static func parsePlaylist(_ body: String, isM3U: Bool) -> [(String, [Episode])] {
+        var map: [String: [Episode]] = [:]
+        var order: [String] = []
+        func add(_ g: String, _ name: String, _ url: String) {
+            if !order.contains(g) { order.append(g) }
+            map[g, default: []].append(Episode(title: name.isEmpty ? url : name, link: url, videoURL: url,
+                                               headers: [:], season: 1, number: (map[g]?.count ?? 0) + 1))
+        }
+        if isM3U || body.contains("#EXTINF") {
+            var name = "", group = "未分组"
+            for raw in body.components(separatedBy: "\n") {
+                let line = raw.trimmingCharacters(in: .whitespaces)
+                if line.isEmpty { continue }
+                if line.hasPrefix("#EXTINF") {
+                    name = line.components(separatedBy: ",").dropFirst().joined(separator: ",")
+                        .trimmingCharacters(in: .whitespaces)
+                    if let g = attr(line, "group-title"), !g.isEmpty { group = g } else { group = "未分组" }
+                } else if !line.hasPrefix("#"), line.hasPrefix("http") {
+                    add(group, name, line)
+                    name = ""
+                }
+            }
+        } else {
+            var group = "未分组"
+            for raw in body.components(separatedBy: "\n") {
+                let line = raw.trimmingCharacters(in: .whitespaces)
+                if line.isEmpty || line.hasPrefix("//") { continue }
+                if line.contains("#genre#") {
+                    let g = line.components(separatedBy: ",").first ?? ""
+                    group = g.isEmpty ? "未分组" : g
+                    continue
+                }
+                let parts = line.components(separatedBy: ",")
+                if parts.count >= 2, parts[1].hasPrefix("http") { add(group, parts[0], parts[1]) }
+            }
+        }
+        return order.map { ($0, map[$0] ?? []) }
+    }
+
+    static func attr(_ line: String, _ key: String) -> String? {
+        guard let r = line.range(of: "\(key)=\"") else { return nil }
+        let rest = line[r.upperBound...]
+        guard let end = rest.firstIndex(of: "\"") else { return nil }
+        return String(rest[..<end])
+    }
+}
