@@ -1,0 +1,9 @@
+name: Probe Build
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: macos-14
+    timeout-minutes: 10
+    steps:
+      - run: echo hello && swiftc --version
