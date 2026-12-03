@@ -180,6 +180,49 @@ final class Library {
 
     // MARK: 导入
 
+    /// 本地文件导入（js / py / rex / json / m3u / txt）
+    func importLocalFile(_ url: URL) async -> (added: [Source], failed: [String]) {
+        let scoped = url.startAccessingSecurityScopedResource()
+        defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+        guard let data = try? Data(contentsOf: url), data.count < 16 * 1024 * 1024 else {
+            return ([], [url.lastPathComponent + "：读取失败或文件过大"])
+        }
+        guard let text = String(data: data, encoding: .utf8) else {
+            return ([], [url.lastPathComponent + "：不是文本文件"])
+        }
+        let ext = url.pathExtension.lowercased()
+        let title = url.deletingPathExtension().lastPathComponent
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        do {
+            switch ext {
+            case "py":
+                let r = try addPython(trimmed, title: title, api: ""); save(); return (r, [])
+            case "js":
+                let r = try addScript(trimmed, title: title, url: nil); save(); return (r, [])
+            case "rex", "json":
+                if let o = jsonObject(trimmed) as? [String: Any] {
+                    return await importJSONObject(o, base: nil)
+                }
+                if trimmed.contains("WidgetMetadata") || trimmed.contains("WeBox.define") {
+                    let r = try addScript(trimmed, title: title, url: nil); save(); return (r, [])
+                }
+                return ([], [title + "：JSON 里没有 widgets / sites"])
+            case "m3u", "m3u8", "txt":
+                let fake = URL(string: "file://" + url.path)!
+                let r = try addPlaylist(trimmed, title: title, url: fake,
+                                        kind: trimmed.hasPrefix("#EXTM3U") ? .m3u : .txt)
+                save(); return (r, [])
+            default:
+                if trimmed.contains("WidgetMetadata") || trimmed.contains("WeBox.define") {
+                    let r = try addScript(trimmed, title: title, url: nil); save(); return (r, [])
+                }
+                return ([], [title + "：不支持的扩展名 ." + ext])
+            }
+        } catch {
+            return ([], [title + "：" + error.localizedDescription])
+        }
+    }
+
     func importURLs(_ raw: String) async -> (added: [Source], failed: [String]) {
         var added: [Source] = [], failed: [String] = []
         let text = raw.trimmingCharacters(in: .whitespacesAndNewlines)

@@ -3,6 +3,7 @@ import Foundation
 import JavaScriptCore
 import CryptoKit
 import AVFoundation
+import UIKit
 
 // MARK: - 桥接请求
 

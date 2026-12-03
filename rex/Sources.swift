@@ -31,7 +31,7 @@ final class SourcesViewController: UITableViewController {
 
     override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         if section == 0 { return max(sources.count, 1) }
-        if section == 1 { return 3 }
+        if section == 1 { return 4 }
         return 2
     }
 
@@ -57,14 +57,23 @@ final class SourcesViewController: UITableViewController {
             }
             let s = sources[indexPath.row]
             cell.textLabel?.text = s.title
-            cell.detailTextLabel?.text = s.note
+            let badge: String
+            switch s.kindEnum {
+            case .js: badge = s.builtin ? "内置 JS" : "JS"
+            case .cms: badge = "CMS"
+            case .m3u: badge = "M3U"
+            case .txt: badge = "TXT"
+            case .py: badge = "Python"
+            case .tvbox: badge = "TVBox"
+            }
+            cell.detailTextLabel?.text = badge + (s.note.isEmpty ? "" : " · " + s.note)
             cell.accessoryType = .disclosureIndicator
             return cell
         }
         if indexPath.section == 1 {
-            let titles = ["导入源 / 订阅", "恢复内置 41 个源", "清空播放记录"]
+            let titles = ["导入源 / 订阅", "从文件导入（.js/.py/.rex/.json/.m3u/.txt）", "恢复内置 41 个源", "清空播放记录"]
             cell.textLabel?.text = titles[indexPath.row]
-            cell.textLabel?.textColor = indexPath.row == 1 ? Palette.tint : Palette.text
+            cell.textLabel?.textColor = indexPath.row == 2 ? Palette.tint : Palette.text
             return cell
         }
         let titles = ["已导入 \(sources.filter { !$0.builtin }.count) 个自定义源", "关于 Rex 源播放器"]
@@ -83,7 +92,8 @@ final class SourcesViewController: UITableViewController {
         if indexPath.section == 1 {
             switch indexPath.row {
             case 0: importTapped()
-            case 1: restoreBuiltin()
+            case 1: pickFile()
+            case 2: restoreBuiltin()
             default:
                 let a = UIAlertController(title: "清空播放记录？", message: nil, preferredStyle: .actionSheet)
                 a.addAction(UIAlertAction(title: "清空", style: .destructive) { _ in History.shared.clear() })
@@ -134,6 +144,14 @@ final class SourcesViewController: UITableViewController {
             done(true)
         }
         return UISwipeActionsConfiguration(actions: [d])
+    }
+
+    @objc private func pickFile() {
+        let types = ["public.plain-text", "public.data", "public.json"]
+        let p = UIDocumentPickerViewController(documentTypes: types, in: .import)
+        p.allowsMultipleSelection = true
+        p.delegate = self
+        present(p, animated: true)
     }
 
     private func restoreBuiltin() {
@@ -256,6 +274,24 @@ final class ImportViewController: UIViewController {
             if !r.added.isEmpty {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { [weak self] in self?.dismiss(animated: true) }
             }
+        }
+    }
+}
+
+extension SourcesViewController: UIDocumentPickerDelegate {
+    func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) {
+        guard !urls.isEmpty else { return }
+        Task {
+            var ok: [String] = [], fail: [String] = []
+            for u in urls {
+                let r = await Library.shared.importLocalFile(u)
+                ok += r.added.map { $0.title }
+                fail += r.failed
+            }
+            SessionPool.shared.clear()
+            var msg = "导入成功 \(ok.count) 个"
+            if !fail.isEmpty { msg += "，失败 \(fail.count) 个\n" + fail.prefix(5).joined(separator: "\n") }
+            alert(self, "文件导入", msg)
         }
     }
 }
