@@ -1,0 +1,8 @@
+# Codeberg / Woodpecker：Linux 构建容器（纯 Swift 工具链即可跑解析测试）
+# macOS 出包需要 Mac runner 或本机执行 build_mac.sh
+pipeline:
+  parser-test:
+    image: swift:5.10
+    commands:
+      - swiftc -O tests/parser_main.swift -o /tmp/parser_test
+      - /tmp/parser_test

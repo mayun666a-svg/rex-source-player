@@ -1,0 +1,16 @@
+# Cirrus CI：macOS 免费额度（开源仓库）每月约 100 分钟
+macos_task:
+  macos_instance:
+    image: ghcr.io/cirruslabs/macos-runner:sonoma
+  timeout_in: 45m
+  prepare_script:
+    - xcodebuild -version
+    - swiftc --version
+  test_script:
+    - swiftc -O tests/parser_main.swift -o /tmp/parser_test
+    - /tmp/parser_test
+  build_script:
+    - chmod +x build.sh build_mac.sh
+    - ./build_mac.sh
+  ipa_artifacts:
+    path: "Rex-1.0.0.ipa"

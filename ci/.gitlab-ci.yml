@@ -1,0 +1,18 @@
+# GitLab CI：Linux 任务跑解析器测试；macOS 构建需要你的 runner 带 Xcode
+stages: [test, build]
+
+parser-test:
+  stage: test
+  image: swift:5.10
+  script:
+    - swiftc -O tests/parser_main.swift -o /tmp/parser_test
+    - /tmp/parser_test
+
+build-ipa:
+  stage: build
+  tags: [macos]          # 换成你 macOS runner 的 tag
+  script:
+    - ./build_mac.sh
+  artifacts:
+    paths: [Rex-1.0.0.ipa]
+    expire_in: 2 weeks
