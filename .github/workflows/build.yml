@@ -1,0 +1,26 @@
+name: Build Rex IPA
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show toolchain
+        run: xcodebuild -version && swiftc --version
+      - name: Build
+        run: |
+          chmod +x build.sh
+          ./build.sh
+      - name: Verify
+        run: |
+          file Payload/Rex.app/Rex
+          ls -la Rex-1.0.0.ipa
+          unzip -l Rex-1.0.0.ipa | tail -5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Rex-ipa
+          path: Rex-1.0.0.ipa
+          if-no-files-found: error
+          retention-days: 14

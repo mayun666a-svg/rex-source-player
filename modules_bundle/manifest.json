@@ -1,0 +1,7849 @@
+{
+ "name": "宝宝巴士乐园",
+ "title": "宝宝巴士乐园",
+ "widgets": [
+  {
+   "id": "forward.javxx.tut",
+   "title": "123AV",
+   "description": "123AV · 修复列表封面(data-preview) | t.me/nostremby",
+   "logo": "https://123av.com/assets/123av/favicon.png",
+   "version": "1.3.1",
+   "file": "forward.javxx.tut.js",
+   "modules": [
+    {
+     "title": "新发布",
+     "functionName": "loadNew",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "热门",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最近",
+     "functionName": "loadRecent",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "有码",
+     "functionName": "loadCensored",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "无码",
+     "functionName": "loadUncensored",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.91porn.tut",
+   "title": "AV&国产 - 91Porn",
+   "description": "91Porn 分类/搜索/直链 | t.me/nostremby",
+   "logo": "",
+   "version": "1.1.0",
+   "file": "forward.91porn.tut.js",
+   "modules": [
+    {
+     "title": "当前最热",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "91原创",
+     "functionName": "loadOri",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "本月最热",
+     "functionName": "loadTop",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "上月最热",
+     "functionName": "loadTopLast",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最近加精",
+     "functionName": "loadRf",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "10分钟以上",
+     "functionName": "loadLong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "20分钟以上",
+     "functionName": "loadLonger",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "本月收藏",
+     "functionName": "loadTf",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "收藏最多",
+     "functionName": "loadMf",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "高清",
+     "functionName": "loadHd",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "全部视频",
+     "functionName": "loadAll",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.134x.tut",
+   "title": "AV&国产 - 134X",
+   "description": "热门/精选/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.1.0",
+   "file": "forward.134x.tut.js",
+   "modules": [
+    {
+     "title": "热门",
+     "functionName": "loadPopular",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "精选",
+     "functionName": "loadFeatured",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "搜索",
+     "functionName": "search",
+     "type": "",
+     "params": [
+      {
+       "name": "keyword",
+       "title": "关键词",
+       "type": "input"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.57cg.tut",
+   "title": "AV&国产 - 57吃瓜",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.1.0",
+   "file": "forward.57cg.tut.js",
+   "modules": [
+    {
+     "title": "热门",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "首页最新",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "今日吃瓜",
+     "functionName": "loadJrcg",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "成人AI短剧",
+     "functionName": "loadAiDuanju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "每日大赛",
+     "functionName": "loadMrds",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "网红黑料",
+     "functionName": "loadWanghong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "网黄合集",
+     "functionName": "loadVideo",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "出轨劈腿",
+     "functionName": "loadCheating",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "直播擦边",
+     "functionName": "loadLive",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.cartoonporno.tut",
+   "title": "AV&国产 - Cartoonporno",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.4.0",
+   "file": "forward.cartoonporno.tut.js",
+   "modules": [
+    {
+     "title": "最新",
+     "functionName": "loadNew",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Hentai",
+     "functionName": "loadHentai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "3D",
+     "functionName": "load3d",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Big Ass",
+     "functionName": "loadBigAss",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Sexy",
+     "functionName": "loadSexy",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Stockings",
+     "functionName": "loadStockings",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Tits",
+     "functionName": "loadTits",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.hanime1.tut",
+   "title": "AV&国产 - Hanime1",
+   "description": "裏番/分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.0.1",
+   "file": "forward.hanime1.tut.js",
+   "modules": [
+    {
+     "title": "首页最新",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "裏番",
+     "functionName": "loadUra",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "泡麵番",
+     "functionName": "loadPao",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Motion Anime",
+     "functionName": "loadMotion",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "3D動畫",
+     "functionName": "load3d",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "同人作品",
+     "functionName": "loadDoujin",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "MMD",
+     "functionName": "loadMmd",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Cosplay",
+     "functionName": "loadCosplay",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "JK",
+     "functionName": "loadJK",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "中文字幕",
+     "functionName": "loadSub",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "純愛",
+     "functionName": "loadPure",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "NTR",
+     "functionName": "loadNtr",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.jable.tut",
+   "title": "Jable",
+   "description": "Jable 热门/新作/中字/主题 | t.me/nostremby",
+   "logo": "",
+   "version": "1.2.7",
+   "file": "forward.jable.tut.js",
+   "modules": [
+    {
+     "title": "热门榜",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "sort_by",
+       "title": "时间范围",
+       "type": "enumeration",
+       "value": "video_viewed_week",
+       "enumOptions": [
+        {
+         "title": "今日",
+         "value": "video_viewed_today"
+        },
+        {
+         "title": "本周",
+         "value": "video_viewed_week"
+        },
+        {
+         "title": "本月",
+         "value": "video_viewed_month"
+        },
+        {
+         "title": "全部",
+         "value": "video_viewed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "新作上市",
+     "functionName": "loadNew",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "latest-updates",
+       "enumOptions": [
+        {
+         "title": "最新发布",
+         "value": "latest-updates"
+        },
+        {
+         "title": "最多观看",
+         "value": "video_viewed"
+        },
+        {
+         "title": "最多收藏",
+         "value": "most_favourited"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "中文字幕",
+     "functionName": "loadChinese",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "post_date",
+       "enumOptions": [
+        {
+         "title": "最近更新",
+         "value": "post_date"
+        },
+        {
+         "title": "最多观看",
+         "value": "video_viewed"
+        },
+        {
+         "title": "最多收藏",
+         "value": "most_favourited"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "主题分类",
+     "functionName": "loadCategories",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "cat",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "roleplay",
+       "enumOptions": [
+        {
+         "title": "角色剧情",
+         "value": "roleplay"
+        },
+        {
+         "title": "制服诱惑",
+         "value": "uniform"
+        },
+        {
+         "title": "直接开啪",
+         "value": "sex-only"
+        },
+        {
+         "title": "丝袜美腿",
+         "value": "pantyhose"
+        },
+        {
+         "title": "主奴调教",
+         "value": "bdsm"
+        },
+        {
+         "title": "多P群交",
+         "value": "groupsex"
+        },
+        {
+         "title": "男友视角",
+         "value": "pov"
+        },
+        {
+         "title": "凌辱快感",
+         "value": "insult"
+        },
+        {
+         "title": "盗摄偷拍",
+         "value": "private-cam"
+        },
+        {
+         "title": "无码解放",
+         "value": "uncensored"
+        },
+        {
+         "title": "女同欢愉",
+         "value": "lesbian"
+        },
+        {
+         "title": "中文字幕",
+         "value": "chinese-subtitle"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "post_date",
+       "enumOptions": [
+        {
+         "title": "最近更新",
+         "value": "post_date"
+        },
+        {
+         "title": "最多观看",
+         "value": "video_viewed"
+        },
+        {
+         "title": "最多收藏",
+         "value": "most_favourited"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "搜索",
+     "functionName": "search",
+     "type": "",
+     "params": [
+      {
+       "name": "keyword",
+       "title": "关键词",
+       "type": "input"
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "post_date",
+       "enumOptions": [
+        {
+         "title": "最近更新",
+         "value": "post_date"
+        },
+        {
+         "title": "最多观看",
+         "value": "video_viewed"
+        },
+        {
+         "title": "近期最佳",
+         "value": "post_date_and_popularity"
+        },
+        {
+         "title": "最多收藏",
+         "value": "most_favourited"
+        }
+       ]
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.missav.tut",
+   "title": "AV&国产 - MissAV",
+   "description": "MissAV 视频聚合模块；搜索空白时回退最近更新 | 频道 t.me/nostremby",
+   "logo": "",
+   "version": "3.8.4",
+   "file": "forward.missav.tut.js",
+   "modules": [
+    {
+     "title": "最近更新",
+     "functionName": "loadRecentUpdates",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "中文字幕",
+     "functionName": "loadList",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "endpoint",
+       "title": "endpoint",
+       "type": "enumeration",
+       "value": "dm278/cn/chinese-subtitle",
+       "enumOptions": [
+        {
+         "title": "中文字幕",
+         "value": "dm278/cn/chinese-subtitle"
+        }
+       ]
+      },
+      {
+       "name": "filters",
+       "title": "中文字幕筛选",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "所有",
+         "value": ""
+        },
+        {
+         "title": "单人作品",
+         "value": "individual"
+        },
+        {
+         "title": "多人作品",
+         "value": "multiple"
+        },
+        {
+         "title": "中文字幕",
+         "value": "chinese-subtitle"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "released_at",
+       "enumOptions": [
+        {
+         "title": "发行日期",
+         "value": "released_at"
+        },
+        {
+         "title": "最近更新",
+         "value": "published_at"
+        },
+        {
+         "title": "收藏数",
+         "value": "saved"
+        },
+        {
+         "title": "今日浏览数",
+         "value": "today_views"
+        },
+        {
+         "title": "本周浏览数",
+         "value": "weekly_views"
+        },
+        {
+         "title": "本月浏览数",
+         "value": "monthly_views"
+        },
+        {
+         "title": "总浏览数",
+         "value": "views"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "日本AV",
+     "functionName": "loadList",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "endpoint",
+       "title": "endpoint",
+       "type": "enumeration",
+       "value": "dm632/cn/release",
+       "enumOptions": [
+        {
+         "title": "最新发布",
+         "value": "dm632/cn/release"
+        },
+        {
+         "title": "本周热门",
+         "value": "dm170/cn/weekly-hot"
+        },
+        {
+         "title": "月度热门",
+         "value": "dm266/cn/monthly-hot"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "released_at",
+       "enumOptions": [
+        {
+         "title": "发行日期",
+         "value": "released_at"
+        },
+        {
+         "title": "最近更新",
+         "value": "published_at"
+        },
+        {
+         "title": "收藏数",
+         "value": "saved"
+        },
+        {
+         "title": "今日浏览数",
+         "value": "today_views"
+        },
+        {
+         "title": "本周浏览数",
+         "value": "weekly_views"
+        },
+        {
+         "title": "本月浏览数",
+         "value": "monthly_views"
+        },
+        {
+         "title": "总浏览数",
+         "value": "views"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "素人",
+     "functionName": "loadList",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "endpoint",
+       "title": "endpoint",
+       "type": "enumeration",
+       "value": "dm36/cn/siro",
+       "enumOptions": [
+        {
+         "title": "SIRO",
+         "value": "dm36/cn/siro"
+        },
+        {
+         "title": "LUXU",
+         "value": "dm34/cn/luxu"
+        },
+        {
+         "title": "GANA",
+         "value": "dm32/cn/gana"
+        },
+        {
+         "title": "PRESTIGE PREMIUM",
+         "value": "dm999/cn/maan"
+        },
+        {
+         "title": "S-CUTE",
+         "value": "dm38/cn/scute"
+        },
+        {
+         "title": "ARA",
+         "value": "dm34/cn/ara"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "released_at",
+       "enumOptions": [
+        {
+         "title": "发行日期",
+         "value": "released_at"
+        },
+        {
+         "title": "最近更新",
+         "value": "published_at"
+        },
+        {
+         "title": "收藏数",
+         "value": "saved"
+        },
+        {
+         "title": "今日浏览数",
+         "value": "today_views"
+        },
+        {
+         "title": "本周浏览数",
+         "value": "weekly_views"
+        },
+        {
+         "title": "本月浏览数",
+         "value": "monthly_views"
+        },
+        {
+         "title": "总浏览数",
+         "value": "views"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "无码影片",
+     "functionName": "loadList",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "endpoint",
+       "title": "endpoint",
+       "type": "enumeration",
+       "value": "dm816/cn/uncensored-leak",
+       "enumOptions": [
+        {
+         "title": "无码流出",
+         "value": "dm816/cn/uncensored-leak"
+        },
+        {
+         "title": "FC2",
+         "value": "dm473/cn/fc2"
+        },
+        {
+         "title": "HEYZO",
+         "value": "dm1977446/cn/heyzo"
+        },
+        {
+         "title": "东京热",
+         "value": "dm42/cn/tokyohot"
+        },
+        {
+         "title": "一本道",
+         "value": "dm4364834/cn/1pondo"
+        },
+        {
+         "title": "Caribbeancom",
+         "value": "dm7414012/cn/caribbeancom"
+        },
+        {
+         "title": "Caribbeancompr",
+         "value": "dm83900/cn/caribbeancompr"
+        },
+        {
+         "title": "10musume",
+         "value": "dm6341956/cn/10musume"
+        },
+        {
+         "title": "pacopacomama",
+         "value": "dm2479243/cn/pacopacomama"
+        },
+        {
+         "title": "Gachinco",
+         "value": "dm150/cn/gachinco"
+        },
+        {
+         "title": "XXX-AV",
+         "value": "dm42/cn/xxxav"
+        },
+        {
+         "title": "人妻斬",
+         "value": "dm37/cn/marriedslash"
+        },
+        {
+         "title": "顽皮4610",
+         "value": "dm33/cn/naughty4610"
+        },
+        {
+         "title": "顽皮0930",
+         "value": "dm37/cn/naughty0930"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "released_at",
+       "enumOptions": [
+        {
+         "title": "发行日期",
+         "value": "released_at"
+        },
+        {
+         "title": "最近更新",
+         "value": "published_at"
+        },
+        {
+         "title": "收藏数",
+         "value": "saved"
+        },
+        {
+         "title": "今日浏览数",
+         "value": "today_views"
+        },
+        {
+         "title": "本周浏览数",
+         "value": "weekly_views"
+        },
+        {
+         "title": "本月浏览数",
+         "value": "monthly_views"
+        },
+        {
+         "title": "总浏览数",
+         "value": "views"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "亚洲AV",
+     "functionName": "loadList",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "endpoint",
+       "title": "endpoint",
+       "type": "enumeration",
+       "value": "dm63/cn/madou",
+       "enumOptions": [
+        {
+         "title": "麻豆传媒",
+         "value": "dm63/cn/madou"
+        },
+        {
+         "title": "TWAV",
+         "value": "dm31/cn/twav"
+        },
+        {
+         "title": "Furuke",
+         "value": "dm15/cn/furuke"
+        },
+        {
+         "title": "韩国直播",
+         "value": "cn/klive"
+        },
+        {
+         "title": "中国直播",
+         "value": "cn/clive"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "released_at",
+       "enumOptions": [
+        {
+         "title": "发行日期",
+         "value": "released_at"
+        },
+        {
+         "title": "最近更新",
+         "value": "published_at"
+        },
+        {
+         "title": "收藏数",
+         "value": "saved"
+        },
+        {
+         "title": "今日浏览数",
+         "value": "today_views"
+        },
+        {
+         "title": "本周浏览数",
+         "value": "weekly_views"
+        },
+        {
+         "title": "本月浏览数",
+         "value": "monthly_views"
+        },
+        {
+         "title": "总浏览数",
+         "value": "views"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "女优",
+     "functionName": "loadList",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "endpoint",
+       "title": "endpoint",
+       "type": "enumeration",
+       "value": "dm179/cn/actresses/%E7%80%AC%E6%88%B8%E7%92%B0%E5%A5%88",
+       "enumOptions": [
+        {
+         "title": "瀬戸環奈",
+         "value": "dm179/cn/actresses/%E7%80%AC%E6%88%B8%E7%92%B0%E5%A5%88"
+        },
+        {
+         "title": "逢泽みゆ",
+         "value": "dm179/cn/actresses/%E9%80%A2%E6%B2%A2%E3%81%BF%E3%82%86"
+        },
+        {
+         "title": "河北彩花",
+         "value": "dm179/cn/actresses/%E6%B2%B3%E5%8C%97%E5%BD%A9%E8%8A%B1"
+        },
+        {
+         "title": "松本一香",
+         "value": "dm179/cn/actresses/%E6%9D%BE%E6%9C%AC%E4%B8%80%E9%A6%99"
+        },
+        {
+         "title": "美园和花",
+         "value": "dm179/cn/actresses/%E7%BE%8E%E5%9B%AD%E5%92%8C%E8%8A%B1"
+        },
+        {
+         "title": "北冈果林",
+         "value": "dm179/cn/actresses/%E5%8C%97%E5%B2%A1%E6%9E%9C%E6%9E%97"
+        },
+        {
+         "title": "柏木こなつ",
+         "value": "dm179/cn/actresses/%E6%9F%8F%E6%9C%A8%E3%81%93%E3%81%AA%E3%81%A4"
+        },
+        {
+         "title": "浅野こころ",
+         "value": "dm179/cn/actresses/%E6%B5%85%E9%87%8E%E3%81%93%E3%81%93%E3%82%8D"
+        },
+        {
+         "title": "北野未奈",
+         "value": "dm179/cn/actresses/%E5%8C%97%E9%87%8E%E6%9C%AA%E5%A5%88"
+        },
+        {
+         "title": "清原みゆう",
+         "value": "dm179/cn/actresses/%E6%B8%85%E5%8E%9F%E3%81%BF%E3%82%86%E3%81%86"
+        },
+        {
+         "title": "沙月惠奈",
+         "value": "dm179/cn/actresses/%E6%B2%99%E6%9C%88%E6%83%A0%E5%A5%88"
+        },
+        {
+         "title": "miru",
+         "value": "dm179/cn/actresses/miru"
+        },
+        {
+         "title": "七森莉莉",
+         "value": "dm179/cn/actresses/%E4%B8%83%E6%A3%AE%E8%8E%89%E8%8E%89"
+        },
+        {
+         "title": "七濑爱丽丝",
+         "value": "dm179/cn/actresses/%E4%B8%83%E6%BF%91%E7%88%B1%E4%B8%BD%E4%B8%9D"
+        },
+        {
+         "title": "鹫尾芽衣",
+         "value": "dm179/cn/actresses/%E9%B9%AB%E5%B0%BE%E8%8A%BD%E8%A1%A3"
+        },
+        {
+         "title": "博多彩叶",
+         "value": "dm179/cn/actresses/%E5%8D%9A%E5%A4%9A%E5%BD%A9%E5%8F%B6"
+        },
+        {
+         "title": "石川澪",
+         "value": "dm179/cn/actresses/%E7%9F%B3%E5%B7%9D%E6%BE%AA"
+        },
+        {
+         "title": "白上咲花",
+         "value": "dm179/cn/actresses/%E7%99%BD%E4%B8%8A%E5%92%B2%E8%8A%B1"
+        },
+        {
+         "title": "田野忧",
+         "value": "dm179/cn/actresses/%E7%94%B0%E9%87%8E%E5%BF%A7"
+        },
+        {
+         "title": "未步なな",
+         "value": "dm179/cn/actresses/%E6%9C%AA%E6%AD%A5%E3%81%AA%E3%81%AA"
+        },
+        {
+         "title": "村上悠华",
+         "value": "dm179/cn/actresses/%E6%9D%91%E4%B8%8A%E6%82%A0%E5%8D%8E"
+        },
+        {
+         "title": "三田真铃",
+         "value": "dm179/cn/actresses/%E4%B8%89%E7%94%B0%E7%9C%9F%E9%93%83"
+        },
+        {
+         "title": "八掛うみ",
+         "value": "dm179/cn/actresses/%E5%85%AB%E6%8E%9B%E3%81%86%E3%81%BF"
+        },
+        {
+         "title": "初美なのか",
+         "value": "dm179/cn/actresses/%E5%88%9D%E7%BE%8E%E3%81%AA%E3%81%AE%E3%81%8B"
+        },
+        {
+         "title": "宮下玲奈",
+         "value": "dm179/cn/actresses/%E5%AE%AE%E4%B8%8B%E7%8E%B2%E5%A5%88"
+        },
+        {
+         "title": "新有菜",
+         "value": "dm58/actresses/%E6%A9%8B%E6%9C%AC%E6%9C%89%E8%8F%9C%20%28%E6%96%B0%E6%9C%89%E8%8F%9C%29"
+        },
+        {
+         "title": "新木希空",
+         "value": "dm179/cn/actresses/%E6%96%B0%E6%9C%A8%E5%B8%8C%E7%A9%BA"
+        },
+        {
+         "title": "明里つむぎ",
+         "value": "dm179/cn/actresses/%E6%98%8E%E9%87%8C%E3%81%A4%E3%82%80%E3%81%8E"
+        },
+        {
+         "title": "本庄鈴",
+         "value": "dm179/cn/actresses/%E6%9C%AC%E5%BA%84%E9%88%B4"
+        },
+        {
+         "title": "桃乃木かな",
+         "value": "dm179/cn/actresses/%E6%A1%83%E4%B9%83%E6%9C%A8%E3%81%8B%E3%81%AA"
+        },
+        {
+         "title": "桜空もも",
+         "value": "dm179/cn/actresses/%E6%A1%9C%E7%A9%BA%E3%82%82%E3%82%82"
+        },
+        {
+         "title": "楓ふうあ",
+         "value": "dm63/actresses/%E6%A5%93%E3%81%B5%E3%81%86%E3%81%82"
+        },
+        {
+         "title": "楓可憐",
+         "value": "dm38/actresses/%E6%A5%93%E5%8F%AF%E6%86%90%20%28%E7%94%B0%E4%B8%AD%E6%AA%B8%E6%AA%AC%29"
+        },
+        {
+         "title": "涼森れむ",
+         "value": "dm179/cn/actresses/%E6%B6%BC%E6%A3%AE%E3%82%8C%E3%82%80"
+        },
+        {
+         "title": "瀧本雫葉",
+         "value": "dm179/cn/actresses/%E7%80%A7%E6%9C%AC%E9%9B%AB%E8%91%89"
+        },
+        {
+         "title": "田中レモン",
+         "value": "dm179/cn/actresses/%E7%94%B0%E4%B8%AD%E3%83%AC%E3%83%A2%E3%83%B3"
+        },
+        {
+         "title": "相沢みなみ",
+         "value": "dm179/cn/actresses/%E7%9B%B8%E6%B2%A2%E3%81%BF%E3%81%AA%E3%81%BF"
+        },
+        {
+         "title": "神木麗",
+         "value": "dm179/cn/actresses/%E7%A5%9E%E6%9C%A8%E9%BA%97"
+        },
+        {
+         "title": "美ノ嶋めぐり",
+         "value": "dm179/cn/actresses/%E7%BE%8E%E3%83%8E%E5%B6%8B%E3%82%81%E3%81%90%E3%82%8A"
+        },
+        {
+         "title": "野々浦暖",
+         "value": "dm179/cn/actresses/%E9%87%8E%E3%80%85%E6%B5%A6%E6%9A%96"
+        },
+        {
+         "title": "青空ひかり",
+         "value": "dm179/cn/actresses/%E9%9D%92%E7%A9%BA%E3%81%B2%E3%81%8B%E3%82%8A"
+        },
+        {
+         "title": "三上悠亚",
+         "value": "dm179/cn/actresses/%E4%B8%89%E4%B8%8A%E6%82%A0%E4%BA%9A"
+        },
+        {
+         "title": "榊原萌",
+         "value": "dm179/cn/actresses/%E6%A6%8A%E5%8E%9F%E8%90%8C"
+        },
+        {
+         "title": "彩月七绪",
+         "value": "dm179/cn/actresses/%E5%BD%A9%E6%9C%88%E4%B8%83%E7%BB%AA"
+        },
+        {
+         "title": "神宫寺奈绪",
+         "value": "dm179/cn/actresses/%E7%A5%9E%E5%AE%AB%E5%AF%BA%E5%A5%88%E7%BB%AA"
+        },
+        {
+         "title": "有村のぞみ",
+         "value": "dm179/cn/actresses/%E6%9C%89%E6%9D%91%E3%81%AE%E3%81%9E%E3%81%BF"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "released_at",
+       "enumOptions": [
+        {
+         "title": "发行日期",
+         "value": "released_at"
+        },
+        {
+         "title": "最近更新",
+         "value": "published_at"
+        },
+        {
+         "title": "收藏数",
+         "value": "saved"
+        },
+        {
+         "title": "今日浏览数",
+         "value": "today_views"
+        },
+        {
+         "title": "本周浏览数",
+         "value": "weekly_views"
+        },
+        {
+         "title": "本月浏览数",
+         "value": "monthly_views"
+        },
+        {
+         "title": "总浏览数",
+         "value": "views"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "类型",
+     "functionName": "loadList",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "endpoint",
+       "title": "endpoint",
+       "type": "enumeration",
+       "value": "dm96/cn/genres/%E9%AB%98%E6%B8%85",
+       "enumOptions": [
+        {
+         "title": "高清",
+         "value": "dm96/cn/genres/%E9%AB%98%E6%B8%85"
+        },
+        {
+         "title": "独家",
+         "value": "dm139/cn/genres/%E7%8B%AC%E5%AE%B6"
+        },
+        {
+         "title": "中出",
+         "value": "dm130/cn/genres/%E4%B8%AD%E5%87%BA"
+        },
+        {
+         "title": "单体作品",
+         "value": "dm122/cn/genres/%E5%8D%95%E4%BD%93%E4%BD%9C%E5%93%81"
+        },
+        {
+         "title": "巨乳",
+         "value": "dm120/cn/genres/%E5%B7%A8%E4%B9%B3"
+        },
+        {
+         "title": "人妻",
+         "value": "dm77/cn/genres/%E4%BA%BA%E5%A6%BB"
+        },
+        {
+         "title": "熟女",
+         "value": "dm118/cn/genres/%E7%86%9F%E5%A5%B3"
+        },
+        {
+         "title": "素人",
+         "value": "dm123/cn/genres/%E7%B4%A0%E4%BA%BA"
+        },
+        {
+         "title": "美少女",
+         "value": "dm437/cn/genres/%E7%BE%8E%E5%B0%91%E5%A5%B3"
+        },
+        {
+         "title": "口交",
+         "value": "dm1301/cn/genres/%E5%8F%A3%E4%BA%A4"
+        },
+        {
+         "title": "多人运动",
+         "value": "dm321/cn/genres/%E5%A4%9A%E4%BA%BA%E8%BF%90%E5%8A%A8"
+        },
+        {
+         "title": "薄格",
+         "value": "dm76/cn/genres/%E8%96%84%E6%A0%BC"
+        },
+        {
+         "title": "骑乘",
+         "value": "dm486/cn/genres/%E9%AA%91%E4%B9%98"
+        },
+        {
+         "title": "痴女",
+         "value": "dm313/cn/genres/%E7%97%B4%E5%A5%B3"
+        },
+        {
+         "title": "4小时以上",
+         "value": "dm738/cn/genres/4%E5%B0%8F%E6%97%B6%E4%BB%A5%E4%B8%8A"
+        },
+        {
+         "title": "女高中生",
+         "value": "dm4448/cn/genres/%E5%A5%B3%E9%AB%98%E4%B8%AD%E7%94%9F"
+        },
+        {
+         "title": "潮吹",
+         "value": "dm161/cn/genres/%E6%BD%AE%E5%90%B9"
+        },
+        {
+         "title": "苗条",
+         "value": "dm757/cn/genres/%E8%8B%97%E6%9D%A1"
+        },
+        {
+         "title": "自拍",
+         "value": "dm978/cn/genres/%E8%87%AA%E6%8B%8D"
+        },
+        {
+         "title": "合集",
+         "value": "dm784/cn/genres/%E5%90%88%E9%9B%86"
+        },
+        {
+         "title": "乳交",
+         "value": "dm594/cn/genres/%E4%B9%B3%E4%BA%A4"
+        },
+        {
+         "title": "恋物癖",
+         "value": "dm117/cn/genres/%E6%81%8B%E7%89%A9%E7%99%96"
+        },
+        {
+         "title": "美乳",
+         "value": "dm215/cn/genres/%E7%BE%8E%E4%B9%B3"
+        },
+        {
+         "title": "NTR",
+         "value": "dm736/cn/genres/NTR"
+        },
+        {
+         "title": "企划",
+         "value": "dm341/cn/genres/%E4%BC%81%E5%88%92"
+        },
+        {
+         "title": "乱伦",
+         "value": "dm56/cn/genres/%E4%B9%B1%E4%BC%A6"
+        },
+        {
+         "title": "搭讪",
+         "value": "dm292/cn/genres/%E6%90%AD%E8%AE%AA"
+        },
+        {
+         "title": "颜射",
+         "value": "dm319/cn/genres/%E9%A2%9C%E5%B0%84"
+        },
+        {
+         "title": "淫乱",
+         "value": "dm903/cn/genres/%E6%B7%AB%E4%B9%B1"
+        },
+        {
+         "title": "偷拍",
+         "value": "dm516/cn/genres/%E5%81%B7%E6%8B%8D"
+        },
+        {
+         "title": "剧情",
+         "value": "dm98/cn/genres/%E5%89%A7%E6%83%85"
+        },
+        {
+         "title": "自慰",
+         "value": "dm7606/cn/genres/%E8%87%AA%E6%85%B0"
+        },
+        {
+         "title": "4K",
+         "value": "dm55/cn/genres/4K"
+        },
+        {
+         "title": "手淫",
+         "value": "dm94/cn/genres/%E6%89%8B%E6%B7%AB"
+        },
+        {
+         "title": "姐姐",
+         "value": "dm793/cn/genres/%E5%A7%90%E5%A7%90"
+        },
+        {
+         "title": "羞辱",
+         "value": "dm161/cn/genres/%E7%BE%9E%E8%BE%B1"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "released_at",
+       "enumOptions": [
+        {
+         "title": "发行日期",
+         "value": "released_at"
+        },
+        {
+         "title": "最近更新",
+         "value": "published_at"
+        },
+        {
+         "title": "收藏数",
+         "value": "saved"
+        },
+        {
+         "title": "今日浏览数",
+         "value": "today_views"
+        },
+        {
+         "title": "本周浏览数",
+         "value": "weekly_views"
+        },
+        {
+         "title": "本月浏览数",
+         "value": "monthly_views"
+        },
+        {
+         "title": "总浏览数",
+         "value": "views"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "发行商",
+     "functionName": "loadList",
+     "type": "video",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "endpoint",
+       "title": "endpoint",
+       "type": "enumeration",
+       "value": "dm825/cn/makers/Moody%27s",
+       "enumOptions": [
+        {
+         "title": "Moody's",
+         "value": "dm825/cn/makers/Moody%27s"
+        },
+        {
+         "title": "Prestige",
+         "value": "dm825/cn/makers/Prestige"
+        },
+        {
+         "title": "Madonna",
+         "value": "dm825/cn/makers/Madonna"
+        },
+        {
+         "title": "S1",
+         "value": "dm825/cn/makers/S1"
+        },
+        {
+         "title": "SOD",
+         "value": "dm825/cn/makers/SOD"
+        },
+        {
+         "title": "IdeaPocket",
+         "value": "dm825/cn/makers/IdeaPocket"
+        },
+        {
+         "title": "Attackers",
+         "value": "dm825/cn/makers/Attackers"
+        },
+        {
+         "title": "Glory Quest",
+         "value": "dm825/cn/makers/Glory%20Quest"
+        },
+        {
+         "title": "ビッグモーカル",
+         "value": "dm825/cn/makers/%E3%83%93%E3%83%83%E3%82%B0%E3%83%A2%E3%83%BC%E3%82%AB%E3%83%AB"
+        },
+        {
+         "title": "NATURAL HIGH",
+         "value": "dm825/cn/makers/NATURAL%20HIGH"
+        },
+        {
+         "title": "Wanz Factory",
+         "value": "dm825/cn/makers/Wanz%20Factory"
+        },
+        {
+         "title": "Takara Visual",
+         "value": "dm825/cn/makers/Takara%20Visual"
+        },
+        {
+         "title": "Fc2",
+         "value": "dm825/cn/makers/Fc2"
+        },
+        {
+         "title": "Premium",
+         "value": "dm825/cn/makers/Premium"
+        },
+        {
+         "title": "Fitch",
+         "value": "dm825/cn/makers/Fitch"
+        },
+        {
+         "title": "VENUS",
+         "value": "dm825/cn/makers/VENUS"
+        },
+        {
+         "title": "DEEP'S",
+         "value": "dm825/cn/makers/DEEP%27S"
+        },
+        {
+         "title": "本中",
+         "value": "dm825/cn/makers/%E6%9C%AC%E4%B8%AD"
+        },
+        {
+         "title": "Hunter",
+         "value": "dm825/cn/makers/Hunter"
+        },
+        {
+         "title": "溜池ゴロー",
+         "value": "dm825/cn/makers/%E6%BA%9C%E6%B1%A0%E3%82%B4%E3%83%AD%E3%83%BC"
+        },
+        {
+         "title": "TMA",
+         "value": "dm825/cn/makers/TMA"
+        },
+        {
+         "title": "センタービレッジ",
+         "value": "dm825/cn/makers/%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8"
+        },
+        {
+         "title": "Das",
+         "value": "dm825/cn/makers/Das"
+        },
+        {
+         "title": "Waap Entertainment",
+         "value": "dm825/cn/makers/Waap%20Entertainment"
+        },
+        {
+         "title": "Crystal-Eizou",
+         "value": "dm825/cn/makers/Crystal-Eizou"
+        },
+        {
+         "title": "kawaii",
+         "value": "dm825/cn/makers/kawaii"
+        },
+        {
+         "title": "ゴーゴーズ",
+         "value": "dm825/cn/makers/%E3%82%B4%E3%83%BC%E3%82%B4%E3%83%BC%E3%82%BA"
+        },
+        {
+         "title": "プラネットプラス",
+         "value": "dm825/cn/makers/%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88%E3%83%97%E3%83%A9%E3%82%B9"
+        },
+        {
+         "title": "OPPAI",
+         "value": "dm825/cn/makers/OPPAI"
+        },
+        {
+         "title": "STAR PARADISE",
+         "value": "dm825/cn/makers/STAR%20PARADISE"
+        },
+        {
+         "title": "E-BODY",
+         "value": "dm825/cn/makers/E-BODY"
+        },
+        {
+         "title": "セレブの友",
+         "value": "dm825/cn/makers/%E3%82%BB%E3%83%AC%E3%83%96%E3%81%AE%E5%8F%8B"
+        },
+        {
+         "title": "ドグマ",
+         "value": "dm825/cn/makers/%E3%83%89%E3%82%B0%E3%83%9E"
+        },
+        {
+         "title": "Alice Japan",
+         "value": "dm825/cn/makers/Alice%20Japan"
+        },
+        {
+         "title": "KM Produce",
+         "value": "dm825/cn/makers/KM%20Produce"
+        },
+        {
+         "title": "桃太郎映像出版",
+         "value": "dm825/cn/makers/%E6%A1%83%E5%A4%AA%E9%83%8E%E6%98%A0%E5%83%8F%E5%87%BA%E7%89%88"
+        }
+       ]
+      },
+      {
+       "name": "sort_by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "released_at",
+       "enumOptions": [
+        {
+         "title": "发行日期",
+         "value": "released_at"
+        },
+        {
+         "title": "最近更新",
+         "value": "published_at"
+        },
+        {
+         "title": "收藏数",
+         "value": "saved"
+        },
+        {
+         "title": "今日浏览数",
+         "value": "today_views"
+        },
+        {
+         "title": "本周浏览数",
+         "value": "weekly_views"
+        },
+        {
+         "title": "本月浏览数",
+         "value": "monthly_views"
+        },
+        {
+         "title": "总浏览数",
+         "value": "views"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "🔍 搜索视频",
+     "functionName": "searchList",
+     "type": "video",
+     "params": [
+      {
+       "name": "keyword",
+       "title": "关键词",
+       "type": "input",
+       "value": "",
+       "description": "可留空，留空显示最近更新"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "MissAV 播放源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.pornhub.tut",
+   "title": "AV&国产 - Pornhub",
+   "description": "热门/分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "3.6.2",
+   "file": "forward.pornhub.tut.js",
+   "modules": [
+    {
+     "title": "热门视频",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最新上传",
+     "functionName": "loadNewest",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最多观看",
+     "functionName": "loadMostViewed",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最高评分",
+     "functionName": "loadTopRated",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "分类",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "category",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "111",
+       "enumOptions": [
+        {
+         "title": "日本",
+         "value": "111"
+        },
+        {
+         "title": "亚洲",
+         "value": "1"
+        },
+        {
+         "title": "业余",
+         "value": "3"
+        },
+        {
+         "title": "大屁股",
+         "value": "4"
+        },
+        {
+         "title": "巨乳",
+         "value": "8"
+        },
+        {
+         "title": "金发",
+         "value": "9"
+        },
+        {
+         "title": "棕发",
+         "value": "11"
+        },
+        {
+         "title": "口交",
+         "value": "13"
+        },
+        {
+         "title": "内射",
+         "value": "15"
+        },
+        {
+         "title": "颜射",
+         "value": "16"
+        },
+        {
+         "title": "黑人",
+         "value": "17"
+        },
+        {
+         "title": "硬核",
+         "value": "21"
+        },
+        {
+         "title": "玩具",
+         "value": "23"
+        },
+        {
+         "title": "公开",
+         "value": "24"
+        },
+        {
+         "title": "黑人白人",
+         "value": "25"
+        },
+        {
+         "title": "拉丁",
+         "value": "26"
+        },
+        {
+         "title": "女同",
+         "value": "27"
+        },
+        {
+         "title": "熟女 Mature",
+         "value": "28"
+        },
+        {
+         "title": "MILF",
+         "value": "29"
+        },
+        {
+         "title": "肛交",
+         "value": "35"
+        },
+        {
+         "title": "POV",
+         "value": "41"
+        },
+        {
+         "title": "红发",
+         "value": "42"
+        },
+        {
+         "title": "三人行",
+         "value": "65"
+        },
+        {
+         "title": "潮吹",
+         "value": "69"
+        },
+        {
+         "title": "按摩",
+         "value": "78"
+        },
+        {
+         "title": "轮奸",
+         "value": "80"
+        },
+        {
+         "title": "卡通",
+         "value": "86"
+        },
+        {
+         "title": "独家",
+         "value": "115"
+        },
+        {
+         "title": "认证业余",
+         "value": "138"
+        },
+        {
+         "title": "小胸",
+         "value": "59"
+        },
+        {
+         "title": "独奏女",
+         "value": "492"
+        },
+        {
+         "title": "60FPS",
+         "value": "105"
+        },
+        {
+         "title": "热门女性",
+         "value": "path:/popularwithwomen"
+        },
+        {
+         "title": "Teen",
+         "value": "path:/categories/teen"
+        },
+        {
+         "title": "HD",
+         "value": "path:/hd"
+        },
+        {
+         "title": "VR",
+         "value": "path:/vr"
+        },
+        {
+         "title": "Hentai",
+         "value": "path:/categories/hentai"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "搜索",
+     "functionName": "search",
+     "type": "",
+     "params": [
+      {
+       "name": "keyword",
+       "title": "关键词",
+       "type": "input"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "stype",
+       "title": "类型",
+       "type": "enumeration",
+       "value": "video",
+       "enumOptions": [
+        {
+         "title": "视频",
+         "value": "video"
+        },
+        {
+         "title": "女优/演员",
+         "value": "pornstar"
+        },
+        {
+         "title": "片商/频道",
+         "value": "channel"
+        }
+       ]
+      },
+      {
+       "name": "sort",
+       "title": "排序(仅视频)",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "最相关",
+         "value": ""
+        },
+        {
+         "title": "最多观看",
+         "value": "mv"
+        },
+        {
+         "title": "最高评分",
+         "value": "tr"
+        },
+        {
+         "title": "最长",
+         "value": "lg"
+        },
+        {
+         "title": "最新",
+         "value": "mr"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "加载播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.supjav.tut",
+   "title": "AV&国产 - SupJav",
+   "description": "热门/最新/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.3.0",
+   "file": "forward.supjav.tut.js",
+   "modules": [
+    {
+     "title": "SupJav 播放线路",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    },
+    {
+     "title": "搜索",
+     "functionName": "searchVideos",
+     "type": "",
+     "params": [
+      {
+       "name": "keyword",
+       "title": "关键词 / 番号 / 演员",
+       "type": "input",
+       "value": ""
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最新",
+     "functionName": "loadList",
+     "type": "",
+     "params": [
+      {
+       "name": "path",
+       "title": "分类",
+       "type": "constant",
+       "value": "/"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "无码",
+     "functionName": "loadList",
+     "type": "",
+     "params": [
+      {
+       "name": "path",
+       "title": "分类",
+       "type": "constant",
+       "value": "/uncensored"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "无码流出",
+     "functionName": "loadList",
+     "type": "",
+     "params": [
+      {
+       "name": "path",
+       "title": "分类",
+       "type": "constant",
+       "value": "/uncensored-leaked"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "有码",
+     "functionName": "loadList",
+     "type": "",
+     "params": [
+      {
+       "name": "path",
+       "title": "分类",
+       "type": "constant",
+       "value": "/censored"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "中文字幕",
+     "functionName": "loadList",
+     "type": "",
+     "params": [
+      {
+       "name": "path",
+       "title": "分类",
+       "type": "constant",
+       "value": "/chinese"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "素人",
+     "functionName": "loadList",
+     "type": "",
+     "params": [
+      {
+       "name": "path",
+       "title": "分类",
+       "type": "constant",
+       "value": "/amateur"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "演员作品",
+     "functionName": "loadActorList",
+     "type": "",
+     "params": [
+      {
+       "name": "actor",
+       "title": "演员名（如 rika omi）",
+       "type": "input",
+       "value": ""
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "分类标签",
+     "functionName": "loadList",
+     "type": "",
+     "params": [
+      {
+       "name": "genre",
+       "title": "标签名",
+       "type": "input",
+       "value": "censored"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.xanimu.tut",
+   "title": "AV&国产 - Xanimu",
+   "description": "成人动漫 | t.me/nostremby",
+   "logo": "",
+   "version": "1.1.0",
+   "file": "forward.xanimu.tut.js",
+   "modules": [
+    {
+     "title": "最新",
+     "functionName": "loadLatest",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "3D",
+     "functionName": "load3d",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Hentai",
+     "functionName": "loadHentai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Cartoon",
+     "functionName": "loadCartoon",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "无码",
+     "functionName": "loadUncensored",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "扶他",
+     "functionName": "loadFuta",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Furry",
+     "functionName": "loadFurry",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Games",
+     "functionName": "loadGames",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "原神",
+     "functionName": "loadGenshin",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "火影",
+     "functionName": "loadNaruto",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.xvideos.tut",
+   "title": "AV&国产 - Xvideos",
+   "description": "热门/最新/搜索 | t.me/nostremby",
+   "logo": "https://www.xvideos.com/favicon-32x32.png",
+   "version": "1.1.2",
+   "file": "forward.xvideos.tut.js",
+   "modules": [
+    {
+     "title": "首页热门",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最新",
+     "functionName": "loadNew",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最佳影片",
+     "functionName": "loadBest",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "说中文的",
+     "functionName": "loadChinese",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "主题分类",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "cat",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "Asian_Woman-32",
+       "enumOptions": [
+        {
+         "title": "亚洲",
+         "value": "Asian_Woman-32"
+        },
+        {
+         "title": "少女",
+         "value": "Teen-13"
+        },
+        {
+         "title": "辣妈",
+         "value": "Milf-19"
+        },
+        {
+         "title": "成熟",
+         "value": "Mature-38"
+        },
+        {
+         "title": "业余",
+         "value": "Amateur-65"
+        },
+        {
+         "title": "巨乳",
+         "value": "Big_Tits-23"
+        },
+        {
+         "title": "巨臀",
+         "value": "Big_Ass-24"
+        },
+        {
+         "title": "口交",
+         "value": "Blowjob-15"
+        },
+        {
+         "title": "肛交",
+         "value": "Anal-12"
+        },
+        {
+         "title": "中出",
+         "value": "Creampie-40"
+        },
+        {
+         "title": "女同",
+         "value": "Lesbian-26"
+        },
+        {
+         "title": "群交",
+         "value": "Gangbang-69"
+        },
+        {
+         "title": "异族",
+         "value": "Interracial-27"
+        },
+        {
+         "title": "丝袜",
+         "value": "Stockings-28"
+        },
+        {
+         "title": "喷出",
+         "value": "Squirting-56"
+        },
+        {
+         "title": "自拍摄像",
+         "value": "Cam_Porn-58"
+        },
+        {
+         "title": "自慰",
+         "value": "Solo_and_Masturbation-33"
+        },
+        {
+         "title": "调教",
+         "value": "Femdom-235"
+        },
+        {
+         "title": "家庭乱搞",
+         "value": "Fucked_Up_Family-81"
+        },
+        {
+         "title": "出轨妻子",
+         "value": "Cuckold-237"
+        },
+        {
+         "title": "黑人",
+         "value": "Black_Woman-30"
+        },
+        {
+         "title": "拉丁",
+         "value": "Latina-16"
+        },
+        {
+         "title": "印度",
+         "value": "Indian-89"
+        },
+        {
+         "title": "AI",
+         "value": "AI-239"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.rou07.tut",
+   "title": "AV&国产 - 肉视频",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.5.2",
+   "file": "forward.rou07.tut.js",
+   "modules": [
+    {
+     "title": "首页推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "AI短剧",
+     "functionName": "loadSeries",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "國產AV",
+     "functionName": "loadGuochan",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "探花",
+     "functionName": "loadTanhua",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "自拍流出",
+     "functionName": "loadSelfie",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "OnlyFans",
+     "functionName": "loadOnlyfans",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "日本",
+     "functionName": "loadJapan",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.huadu.tut",
+   "title": "AV&国产 - 花都",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "https://fwd.uou.qzz.io/icon.png",
+   "version": "1.3.0",
+   "file": "forward.huadu.tut.js",
+   "modules": [
+    {
+     "title": "首页推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "中文字幕",
+     "functionName": "loadChinese",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "无字幕",
+     "functionName": "loadNoSub",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "国产",
+     "functionName": "loadDomestic",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "欧美",
+     "functionName": "loadWestern",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadAnime",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.mitao.tut",
+   "title": "AV&国产 - 蜜桃",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "https://fwd.uou.qzz.io/icon.png",
+   "version": "1.4.0",
+   "file": "forward.mitao.tut.js",
+   "modules": [
+    {
+     "title": "最近更新",
+     "functionName": "loadVideoNew",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "新作上市",
+     "functionName": "loadVideoRelease",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "中文字幕",
+     "functionName": "loadVideoChinese",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "麻豆传媒",
+     "functionName": "loadVideoMadou",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "无码流出",
+     "functionName": "loadVideoUncensored",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "热门",
+     "functionName": "loadVideoHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "蜜桃短剧",
+     "functionName": "loadDuanju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "cat",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "tuijian|huangguo|0",
+       "enumOptions": [
+        {
+         "title": "推荐",
+         "value": "tuijian|huangguo|0"
+        },
+        {
+         "title": "AI成人短剧",
+         "value": "duanju|huangguo|0"
+        },
+        {
+         "title": "AI成人漫剧",
+         "value": "manju|huangguo|0"
+        },
+        {
+         "title": "AI换脸",
+         "value": "huanlian|huangguo|0"
+        },
+        {
+         "title": "AI魔改",
+         "value": "mogai|huangguo|0"
+        },
+        {
+         "title": "排行榜",
+         "value": "rank|huangguo|0"
+        },
+        {
+         "title": "黄豆精选",
+         "value": "all|huangdou|"
+        },
+        {
+         "title": "黄豆原创",
+         "value": "yuandou|huangdou|"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "擦边短剧",
+     "functionName": "loadCaibian",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "cat",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "0|huangdou|0",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "0|huangdou|0"
+        },
+        {
+         "title": "推荐",
+         "value": "1|huangdou|1"
+        },
+        {
+         "title": "全部",
+         "value": "2|huangdou|2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "蜜桃动漫",
+     "functionName": "loadShortv",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "cat",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "all|dongman|0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "all|dongman|0"
+        },
+        {
+         "title": "Hanime",
+         "value": "Hanime|dongman|0"
+        },
+        {
+         "title": "NaughtyMachinima",
+         "value": "NaughtyMachinima|dongman|0"
+        },
+        {
+         "title": "HS日本4K动漫",
+         "value": "HS日本4K动漫|dongman|0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "黑料吃瓜",
+     "functionName": "loadHeiliao",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "cat",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "0|huangdou|0",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "0|huangdou|0"
+        },
+        {
+         "title": "推荐",
+         "value": "1|huangdou|1"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "蜜桃直播",
+     "functionName": "loadLive",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "cat",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "girls||",
+       "enumOptions": [
+        {
+         "title": "女主播",
+         "value": "girls||"
+        },
+        {
+         "title": "情侣",
+         "value": "couples||"
+        },
+        {
+         "title": "男主播",
+         "value": "men||"
+        },
+        {
+         "title": "跨性别",
+         "value": "trans||"
+        },
+        {
+         "title": "中国",
+         "value": "cn||"
+        },
+        {
+         "title": "日本",
+         "value": "jp||"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "国产精品",
+     "functionName": "loadGuochan",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.bianfu.tut",
+   "title": "AV&国产 - 蝙蝠",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "https://fwd.uou.qzz.io/icon.png",
+   "version": "1.1.1",
+   "file": "forward.bianfu.tut.js",
+   "modules": [
+    {
+     "title": "首页推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "tid",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "home",
+       "enumOptions": [
+        {
+         "title": "首页推荐",
+         "value": "home"
+        },
+        {
+         "title": "中文字幕",
+         "value": "64360061"
+        },
+        {
+         "title": "网红主播",
+         "value": "64370061"
+        },
+        {
+         "title": "成人动漫",
+         "value": "64380061"
+        },
+        {
+         "title": "欧美情色",
+         "value": "64390061"
+        },
+        {
+         "title": "国模私拍",
+         "value": "64400061"
+        },
+        {
+         "title": "韩国伦理",
+         "value": "64430061"
+        },
+        {
+         "title": "国产情色",
+         "value": "64170061"
+        },
+        {
+         "title": "日本无码",
+         "value": "64180061"
+        },
+        {
+         "title": "日韩无码",
+         "value": "64170041"
+        },
+        {
+         "title": "欧美精品",
+         "value": "64190041"
+        },
+        {
+         "title": "国产精品",
+         "value": "64200041"
+        },
+        {
+         "title": "中文字幕·2",
+         "value": "64340041"
+        },
+        {
+         "title": "动漫精品",
+         "value": "64360041"
+        },
+        {
+         "title": "日韩精品",
+         "value": "64390041"
+        },
+        {
+         "title": "自拍偷拍",
+         "value": "64430041"
+        },
+        {
+         "title": "大秀视频",
+         "value": "64580041"
+        },
+        {
+         "title": "精品推荐",
+         "value": "64360111"
+        },
+        {
+         "title": "国产色情",
+         "value": "64380111"
+        },
+        {
+         "title": "主播直播",
+         "value": "64390111"
+        },
+        {
+         "title": "91探花",
+         "value": "64630111"
+        },
+        {
+         "title": "传媒出品",
+         "value": "64750111"
+        },
+        {
+         "title": "自拍偷拍·3",
+         "value": "64500111"
+        },
+        {
+         "title": "日本精品",
+         "value": "64530111"
+        },
+        {
+         "title": "欧美精品·3",
+         "value": "64460111"
+        },
+        {
+         "title": "国产自拍",
+         "value": "64170031"
+        },
+        {
+         "title": "欧美极品",
+         "value": "64180031"
+        },
+        {
+         "title": "日韩无码·4",
+         "value": "64190031"
+        },
+        {
+         "title": "中文字幕·4",
+         "value": "64360031"
+        },
+        {
+         "title": "动漫精品·4",
+         "value": "64370031"
+        },
+        {
+         "title": "极骚萝莉",
+         "value": "64380031"
+        },
+        {
+         "title": "三级自慰",
+         "value": "64410031"
+        },
+        {
+         "title": "强奸乱伦",
+         "value": "64420031"
+        },
+        {
+         "title": "国产专区",
+         "value": "64169922"
+        },
+        {
+         "title": "日本有码",
+         "value": "64179922"
+        },
+        {
+         "title": "日本无码·磁",
+         "value": "64189922"
+        },
+        {
+         "title": "欧美色情",
+         "value": "64199922"
+        },
+        {
+         "title": "传媒作品",
+         "value": "64209922"
+        },
+        {
+         "title": "探花直播",
+         "value": "64219922"
+        },
+        {
+         "title": "网黄女神",
+         "value": "64229922"
+        },
+        {
+         "title": "绿帽淫妻",
+         "value": "64239922"
+        },
+        {
+         "title": "麻豆传媒",
+         "value": "64180121"
+        }
+       ]
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "中文字幕",
+     "functionName": "loadL1",
+     "type": "",
+     "params": [
+      {
+       "name": "tid",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "64360061",
+       "enumOptions": [
+        {
+         "title": "中文字幕",
+         "value": "64360061"
+        },
+        {
+         "title": "网红主播",
+         "value": "64370061"
+        },
+        {
+         "title": "成人动漫",
+         "value": "64380061"
+        },
+        {
+         "title": "欧美情色",
+         "value": "64390061"
+        },
+        {
+         "title": "国模私拍",
+         "value": "64400061"
+        },
+        {
+         "title": "韩国伦理",
+         "value": "64430061"
+        },
+        {
+         "title": "国产情色",
+         "value": "64170061"
+        },
+        {
+         "title": "日本无码",
+         "value": "64180061"
+        }
+       ]
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "日韩无码",
+     "functionName": "loadL2",
+     "type": "",
+     "params": [
+      {
+       "name": "tid",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "64170041",
+       "enumOptions": [
+        {
+         "title": "日韩无码",
+         "value": "64170041"
+        },
+        {
+         "title": "欧美精品",
+         "value": "64190041"
+        },
+        {
+         "title": "国产精品",
+         "value": "64200041"
+        },
+        {
+         "title": "中文字幕",
+         "value": "64340041"
+        },
+        {
+         "title": "动漫精品",
+         "value": "64360041"
+        },
+        {
+         "title": "日韩精品",
+         "value": "64390041"
+        },
+        {
+         "title": "自拍偷拍",
+         "value": "64430041"
+        },
+        {
+         "title": "大秀视频",
+         "value": "64580041"
+        }
+       ]
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "精品推荐",
+     "functionName": "loadL3",
+     "type": "",
+     "params": [
+      {
+       "name": "tid",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "64360111",
+       "enumOptions": [
+        {
+         "title": "精品推荐",
+         "value": "64360111"
+        },
+        {
+         "title": "国产色情",
+         "value": "64380111"
+        },
+        {
+         "title": "主播直播",
+         "value": "64390111"
+        },
+        {
+         "title": "91探花",
+         "value": "64630111"
+        },
+        {
+         "title": "传媒出品",
+         "value": "64750111"
+        },
+        {
+         "title": "自拍偷拍",
+         "value": "64500111"
+        },
+        {
+         "title": "日本精品",
+         "value": "64530111"
+        },
+        {
+         "title": "欧美精品",
+         "value": "64460111"
+        }
+       ]
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "国产自拍",
+     "functionName": "loadL4",
+     "type": "",
+     "params": [
+      {
+       "name": "tid",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "64170031",
+       "enumOptions": [
+        {
+         "title": "国产自拍",
+         "value": "64170031"
+        },
+        {
+         "title": "欧美极品",
+         "value": "64180031"
+        },
+        {
+         "title": "日韩无码",
+         "value": "64190031"
+        },
+        {
+         "title": "中文字幕",
+         "value": "64360031"
+        },
+        {
+         "title": "动漫精品",
+         "value": "64370031"
+        },
+        {
+         "title": "极骚萝莉",
+         "value": "64380031"
+        },
+        {
+         "title": "三级自慰",
+         "value": "64410031"
+        },
+        {
+         "title": "强奸乱伦",
+         "value": "64420031"
+        }
+       ]
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "国产专区",
+     "functionName": "loadMagnet",
+     "type": "",
+     "params": [
+      {
+       "name": "tid",
+       "title": "分类",
+       "type": "enumeration",
+       "value": "64169922",
+       "enumOptions": [
+        {
+         "title": "国产专区",
+         "value": "64169922"
+        },
+        {
+         "title": "日本有码",
+         "value": "64179922"
+        },
+        {
+         "title": "日本无码",
+         "value": "64189922"
+        },
+        {
+         "title": "欧美色情",
+         "value": "64199922"
+        },
+        {
+         "title": "传媒作品",
+         "value": "64209922"
+        },
+        {
+         "title": "探花直播",
+         "value": "64219922"
+        },
+        {
+         "title": "网黄女神",
+         "value": "64229922"
+        },
+        {
+         "title": "绿帽淫妻",
+         "value": "64239922"
+        }
+       ]
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.madou.tut",
+   "title": "AV&国产 - 麻豆",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.0.0",
+   "file": "forward.madou.tut.js",
+   "modules": [
+    {
+     "title": "最新",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "麻豆传媒",
+     "functionName": "loadMadou",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "HongKongDoll",
+     "functionName": "loadHkd",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "果冻传媒",
+     "functionName": "loadGuodong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "蜜桃影像",
+     "functionName": "loadMitao",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "天美传媒",
+     "functionName": "loadTianmei",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "精东影业",
+     "functionName": "loadJingdong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "91制片厂",
+     "functionName": "load91",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "皇家华人",
+     "functionName": "loadHuangjia",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "兔子先生",
+     "functionName": "loadTuzi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "星空无限",
+     "functionName": "loadXingkong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "爱豆",
+     "functionName": "loadAidou",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "导演系列",
+     "functionName": "loadDaoyan",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "大象传媒",
+     "functionName": "loadDaxiang",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "猫爪影像",
+     "functionName": "loadMaozhua",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "杏吧",
+     "functionName": "loadXingba",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "乐播传媒",
+     "functionName": "loadLebo",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "PsychoPorn",
+     "functionName": "loadPsycho",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "番外篇",
+     "functionName": "loadFanwai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "花絮",
+     "functionName": "loadHuaxu",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.91crdj.tut",
+   "title": "短剧 - 91成人",
+   "description": "91crdj · 短剧/漫剧/真人剧/视频 | t.me/nostremby",
+   "logo": "https://fwd.uou.qzz.io/icon.png",
+   "version": "1.1.4",
+   "file": "forward.91crdj.tut.js",
+   "modules": [
+    {
+     "title": "热播榜",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最新",
+     "functionName": "loadNew",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "成人短剧",
+     "functionName": "loadDuanju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "成人漫剧",
+     "functionName": "loadManju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "真人剧",
+     "functionName": "loadZhenren",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "成人视频",
+     "functionName": "loadShipin",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.flickreels.tut",
+   "title": "短剧 - FlickReels",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "https://fwd.uou.qzz.io/icon.png",
+   "version": "1.0.7",
+   "file": "forward.flickreels.tut.js",
+   "modules": [
+    {
+     "title": "首页推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "热播榜",
+     "functionName": "loadRank",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "全部短剧",
+     "functionName": "loadAll",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "都市",
+     "functionName": "loadUrban",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "Romance",
+     "functionName": "loadRomance",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "霸总",
+     "functionName": "loadCeo",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "重生",
+     "functionName": "loadRebirth",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "狼人",
+     "functionName": "loadWerewolf",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "古装",
+     "functionName": "loadAncient",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "系统",
+     "functionName": "loadSystem",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.reelshort.tut",
+   "title": "短剧 - ReelShort",
+   "description": "t.me/nostremby",
+   "logo": "",
+   "version": "1.1.1",
+   "file": "forward.reelshort.tut.js",
+   "modules": [
+    {
+     "title": "推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "新剧",
+     "functionName": "loadNew",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.vigloo.tut",
+   "title": "短剧 - Vigloo",
+   "description": "t.me/nostremby",
+   "logo": "",
+   "version": "1.0.1",
+   "file": "forward.vigloo.tut.js",
+   "modules": [
+    {
+     "title": "热门",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.chengguo.tut",
+   "title": "短剧 - 橙果",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "https://fwd.uou.qzz.io/icon.png",
+   "version": "1.0.2",
+   "file": "forward.chengguo.tut.js",
+   "modules": [
+    {
+     "title": "原创短剧",
+     "functionName": "loadYuanchuang",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "魔改短剧",
+     "functionName": "loadMogai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "漫剧",
+     "functionName": "loadManju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "真人短剧",
+     "functionName": "loadZhenren",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "AI短剧",
+     "functionName": "loadAiduanju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "片库索引",
+     "functionName": "loadBrowse",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.jinguoduanju.tut",
+   "title": "短剧 - 禁果",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.1.1",
+   "file": "forward.jinguoduanju.tut.js",
+   "modules": [
+    {
+     "title": "热度",
+     "functionName": "loadHeat",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最新",
+     "functionName": "loadLatest",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "首页推荐",
+     "functionName": "loadLanding",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "全部",
+     "functionName": "loadNavAll",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "原创精品",
+     "functionName": "loadNavOriginal",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "单体作品",
+     "functionName": "loadNavSingle",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫改编",
+     "functionName": "loadNavAnime",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "影视改编",
+     "functionName": "loadNavMovie",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "多集",
+     "functionName": "loadLenMulti",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "单集",
+     "functionName": "loadLenSingle",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "魔改",
+     "functionName": "loadTagMogai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "都市",
+     "functionName": "loadTagDushi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "职场",
+     "functionName": "loadTagZhichang",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "奇幻",
+     "functionName": "loadTagQihuan",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "古装",
+     "functionName": "loadTagGuzhuang",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadTagDongman",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.yeguodj.tut",
+   "title": "短剧 - 野果",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.1.7",
+   "file": "forward.yeguodj.tut.js",
+   "modules": [
+    {
+     "title": "首页推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "发现",
+     "functionName": "loadExplore",
+     "type": "",
+     "params": [
+      {
+       "name": "theme",
+       "title": "主题",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": ""
+        },
+        {
+         "title": "野果原创",
+         "value": "7"
+        },
+        {
+         "title": "真人短剧",
+         "value": "8"
+        },
+        {
+         "title": "魔改漫剧",
+         "value": "9"
+        },
+        {
+         "title": "网红改编",
+         "value": "10"
+        },
+        {
+         "title": "PMV裸舞",
+         "value": "11"
+        }
+       ]
+      },
+      {
+       "name": "setting",
+       "title": "设定",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": ""
+        },
+        {
+         "title": "禁忌伦理",
+         "value": "23"
+        },
+        {
+         "title": "职场反差",
+         "value": "24"
+        },
+        {
+         "title": "改造调教",
+         "value": "25"
+        },
+        {
+         "title": "出轨绿帽",
+         "value": "26"
+        },
+        {
+         "title": "高H剧情",
+         "value": "27"
+        },
+        {
+         "title": "后宫多人",
+         "value": "28"
+        },
+        {
+         "title": "逆袭系统",
+         "value": "53"
+        }
+       ]
+      },
+      {
+       "name": "background",
+       "title": "背景",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": ""
+        },
+        {
+         "title": "校园",
+         "value": "47"
+        },
+        {
+         "title": "都市",
+         "value": "40"
+        },
+        {
+         "title": "年代",
+         "value": "39"
+        },
+        {
+         "title": "古代",
+         "value": "41"
+        },
+        {
+         "title": "玄幻",
+         "value": "43"
+        },
+        {
+         "title": "末世",
+         "value": "45"
+        },
+        {
+         "title": "灵异",
+         "value": "46"
+        }
+       ]
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "排行榜",
+     "functionName": "loadRank",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "野果原创",
+     "functionName": "loadYuanchuang",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "真人短剧",
+     "functionName": "loadZhenren",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "魔改漫剧",
+     "functionName": "loadMogai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.huangguoai.tut",
+   "title": "短剧 - 黄果",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.5.6",
+   "file": "forward.huangguoai.tut.js",
+   "modules": [
+    {
+     "title": "热门",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最新",
+     "functionName": "loadNew",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "排行榜",
+     "functionName": "loadRank",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "AI换脸",
+     "functionName": "loadAiHuanlian",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "AI魔改",
+     "functionName": "loadAiMogai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "短剧",
+     "functionName": "loadDuanju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "漫剧",
+     "functionName": "loadManju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "都市",
+     "functionName": "loadDushi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "现代",
+     "functionName": "loadXiandai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "校园",
+     "functionName": "loadXiaoyuan",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "乡村",
+     "functionName": "loadXiangcun",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "古风",
+     "functionName": "loadGufeng",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "穿越",
+     "functionName": "loadChuanyue",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "重生",
+     "functionName": "loadChongsheng",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "系统",
+     "functionName": "loadXitong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "修仙",
+     "functionName": "loadXiuxian",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "后宫",
+     "functionName": "loadHougong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "赘婿",
+     "functionName": "loadZhuixu",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "逆袭",
+     "functionName": "loadNixi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "霸总",
+     "functionName": "loadBazong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "豪门",
+     "functionName": "loadHaomen",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "甜宠",
+     "functionName": "loadTianchong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "虐恋",
+     "functionName": "loadNuelian",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "熟女",
+     "functionName": "loadShunv",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "乱伦",
+     "functionName": "loadLuanlun",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "母子",
+     "functionName": "loadMuzi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "人妻",
+     "functionName": "loadRenqi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "巨乳",
+     "functionName": "loadJuru",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "黑丝",
+     "functionName": "loadHeisi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "办公室",
+     "functionName": "loadBangongshi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.hddj.tut",
+   "title": "短剧 - 黄豆",
+   "description": "黄豆短剧（代理）· 仅免费集 | t.me/nostremby",
+   "logo": "",
+   "version": "1.1.1",
+   "file": "forward.hddj.tut.js",
+   "modules": [
+    {
+     "title": "首页",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "独家原创",
+     "functionName": "loadYuandou",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "魔改短剧",
+     "functionName": "loadMgdj",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "AI漫剧",
+     "functionName": "loadAi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "真人短剧",
+     "functionName": "loadReal",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "二次元",
+     "functionName": "loadErciyuan",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "擦边短剧",
+     "functionName": "loadCbdj",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.huangju.tut",
+   "title": "短剧 - 红果黄剧",
+   "description": "短剧 | t.me/nostremby",
+   "logo": "",
+   "version": "1.6.3",
+   "file": "forward.huangju.tut.js",
+   "modules": [
+    {
+     "title": "热门",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "最新",
+     "functionName": "loadLatest",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "成人",
+     "functionName": "loadAdult",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "魔改",
+     "functionName": "loadMoGai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "爱情甜宠",
+     "functionName": "loadRomanceGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "都市",
+     "functionName": "loadUrban",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "玄幻脑洞",
+     "functionName": "loadFantasyGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "悬疑",
+     "functionName": "loadSuspense",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "穿越重生",
+     "functionName": "loadRebirthGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "仙侠古装",
+     "functionName": "loadXianXiaGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "青春校园",
+     "functionName": "loadYouthGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "家庭情感",
+     "functionName": "loadFamilyGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "逆袭复仇",
+     "functionName": "loadCounterGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "灵异恐怖",
+     "functionName": "loadHorrorGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "原创精选",
+     "functionName": "loadOriginalGroup",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "解析播放",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.hema.tut",
+   "title": "短剧 - 河马",
+   "description": "河马短剧分类、搜索与播放 | t.me/nostremby",
+   "logo": "",
+   "version": "1.1.0",
+   "file": "forward.hema.tut.js",
+   "modules": [
+    {
+     "title": "全部",
+     "functionName": "loadAll",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "逆袭",
+     "functionName": "loadNixi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "重生",
+     "functionName": "loadChongsheng",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "甜宠",
+     "functionName": "loadTianchong",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "现代言情",
+     "functionName": "loadXiandaiYanqing",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "都市",
+     "functionName": "loadDushi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "古装",
+     "functionName": "loadGuzhuang",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "穿越",
+     "functionName": "loadChuanyue",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "萌宝",
+     "functionName": "loadMengbao",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "悬疑",
+     "functionName": "loadXuanyi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "家庭",
+     "functionName": "loadJiating",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "神医",
+     "functionName": "loadShenyi",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "女性成长",
+     "functionName": "loadNvxing",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "战神",
+     "functionName": "loadZhanshen",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "总裁",
+     "functionName": "loadZongcai",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "古代言情",
+     "functionName": "loadGudaiYanqing",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "漫剧",
+     "functionName": "loadManju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.juwu.tut",
+   "title": "影视 - 剧屋",
+   "description": "影视聚合 | t.me/nostremby",
+   "logo": "https://fwd.uou.qzz.io/icon.png",
+   "version": "1.2.2",
+   "file": "forward.juwu.tut.js",
+   "modules": [
+    {
+     "title": "最新",
+     "functionName": "loadLatest",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "热门",
+     "functionName": "loadHot",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "短剧",
+     "functionName": "loadDuanju",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "time",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "time"
+        },
+        {
+         "title": "最热",
+         "value": "hits"
+        },
+        {
+         "title": "评分",
+         "value": "score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "情色电影",
+     "functionName": "loadMovie",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "time",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "time"
+        },
+        {
+         "title": "最热",
+         "value": "hits"
+        },
+        {
+         "title": "评分",
+         "value": "score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.ikanbot.tut",
+   "title": "影视 - 爱看机器人",
+   "description": "影视聚合 | t.me/nostremby",
+   "logo": "https://www1.ikanbot.com/favicon.ico",
+   "version": "1.1.5",
+   "file": "forward.ikanbot.tut.js",
+   "modules": [
+    {
+     "title": "首页推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "电影",
+     "functionName": "loadMovie",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "剧集",
+     "functionName": "loadTv",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadAnime",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "综艺",
+     "functionName": "loadVariety",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.guazi.tut",
+   "title": "影视 - 瓜子",
+   "description": "分类/搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "1.0.4",
+   "file": "forward.guazi.tut.js",
+   "modules": [
+    {
+     "title": "首页推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "电影",
+     "functionName": "loadMovie",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "year",
+       "title": "年份",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "2026",
+         "value": "2026"
+        },
+        {
+         "title": "2025",
+         "value": "2025"
+        },
+        {
+         "title": "2024",
+         "value": "2024"
+        },
+        {
+         "title": "2023",
+         "value": "2023"
+        },
+        {
+         "title": "2022",
+         "value": "2022"
+        },
+        {
+         "title": "2021",
+         "value": "2021"
+        },
+        {
+         "title": "2020",
+         "value": "2020"
+        },
+        {
+         "title": "2019",
+         "value": "2019"
+        },
+        {
+         "title": "2018",
+         "value": "2018"
+        },
+        {
+         "title": "2017",
+         "value": "2017"
+        },
+        {
+         "title": "更早",
+         "value": "2004"
+        }
+       ]
+      },
+      {
+       "name": "area",
+       "title": "地区",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "大陆",
+         "value": "大陆"
+        },
+        {
+         "title": "香港",
+         "value": "香港"
+        },
+        {
+         "title": "台湾",
+         "value": "台湾"
+        },
+        {
+         "title": "美国",
+         "value": "美国"
+        },
+        {
+         "title": "韩国",
+         "value": "韩国"
+        },
+        {
+         "title": "日本",
+         "value": "日本"
+        },
+        {
+         "title": "英国",
+         "value": "英国"
+        },
+        {
+         "title": "法国",
+         "value": "法国"
+        },
+        {
+         "title": "泰国",
+         "value": "泰国"
+        },
+        {
+         "title": "印度",
+         "value": "印度"
+        },
+        {
+         "title": "其他",
+         "value": "其他"
+        }
+       ]
+      },
+      {
+       "name": "sort",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "d_id",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "d_id"
+        },
+        {
+         "title": "最热",
+         "value": "d_hits"
+        },
+        {
+         "title": "推荐",
+         "value": "d_score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "电视剧",
+     "functionName": "loadTv",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "year",
+       "title": "年份",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "2026",
+         "value": "2026"
+        },
+        {
+         "title": "2025",
+         "value": "2025"
+        },
+        {
+         "title": "2024",
+         "value": "2024"
+        },
+        {
+         "title": "2023",
+         "value": "2023"
+        },
+        {
+         "title": "2022",
+         "value": "2022"
+        },
+        {
+         "title": "2021",
+         "value": "2021"
+        },
+        {
+         "title": "2020",
+         "value": "2020"
+        },
+        {
+         "title": "2019",
+         "value": "2019"
+        },
+        {
+         "title": "2018",
+         "value": "2018"
+        },
+        {
+         "title": "2017",
+         "value": "2017"
+        },
+        {
+         "title": "更早",
+         "value": "2004"
+        }
+       ]
+      },
+      {
+       "name": "area",
+       "title": "地区",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "大陆",
+         "value": "大陆"
+        },
+        {
+         "title": "香港",
+         "value": "香港"
+        },
+        {
+         "title": "台湾",
+         "value": "台湾"
+        },
+        {
+         "title": "美国",
+         "value": "美国"
+        },
+        {
+         "title": "韩国",
+         "value": "韩国"
+        },
+        {
+         "title": "日本",
+         "value": "日本"
+        },
+        {
+         "title": "英国",
+         "value": "英国"
+        },
+        {
+         "title": "法国",
+         "value": "法国"
+        },
+        {
+         "title": "泰国",
+         "value": "泰国"
+        },
+        {
+         "title": "印度",
+         "value": "印度"
+        },
+        {
+         "title": "其他",
+         "value": "其他"
+        }
+       ]
+      },
+      {
+       "name": "sort",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "d_id",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "d_id"
+        },
+        {
+         "title": "最热",
+         "value": "d_hits"
+        },
+        {
+         "title": "推荐",
+         "value": "d_score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "综艺",
+     "functionName": "loadVariety",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "year",
+       "title": "年份",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "2026",
+         "value": "2026"
+        },
+        {
+         "title": "2025",
+         "value": "2025"
+        },
+        {
+         "title": "2024",
+         "value": "2024"
+        },
+        {
+         "title": "2023",
+         "value": "2023"
+        },
+        {
+         "title": "2022",
+         "value": "2022"
+        },
+        {
+         "title": "2021",
+         "value": "2021"
+        },
+        {
+         "title": "2020",
+         "value": "2020"
+        },
+        {
+         "title": "2019",
+         "value": "2019"
+        },
+        {
+         "title": "2018",
+         "value": "2018"
+        },
+        {
+         "title": "2017",
+         "value": "2017"
+        },
+        {
+         "title": "更早",
+         "value": "2004"
+        }
+       ]
+      },
+      {
+       "name": "area",
+       "title": "地区",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "大陆",
+         "value": "大陆"
+        },
+        {
+         "title": "香港",
+         "value": "香港"
+        },
+        {
+         "title": "台湾",
+         "value": "台湾"
+        },
+        {
+         "title": "美国",
+         "value": "美国"
+        },
+        {
+         "title": "韩国",
+         "value": "韩国"
+        },
+        {
+         "title": "日本",
+         "value": "日本"
+        },
+        {
+         "title": "英国",
+         "value": "英国"
+        },
+        {
+         "title": "法国",
+         "value": "法国"
+        },
+        {
+         "title": "泰国",
+         "value": "泰国"
+        },
+        {
+         "title": "印度",
+         "value": "印度"
+        },
+        {
+         "title": "其他",
+         "value": "其他"
+        }
+       ]
+      },
+      {
+       "name": "sort",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "d_id",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "d_id"
+        },
+        {
+         "title": "最热",
+         "value": "d_hits"
+        },
+        {
+         "title": "推荐",
+         "value": "d_score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadAnime",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "year",
+       "title": "年份",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "2026",
+         "value": "2026"
+        },
+        {
+         "title": "2025",
+         "value": "2025"
+        },
+        {
+         "title": "2024",
+         "value": "2024"
+        },
+        {
+         "title": "2023",
+         "value": "2023"
+        },
+        {
+         "title": "2022",
+         "value": "2022"
+        },
+        {
+         "title": "2021",
+         "value": "2021"
+        },
+        {
+         "title": "2020",
+         "value": "2020"
+        },
+        {
+         "title": "2019",
+         "value": "2019"
+        },
+        {
+         "title": "2018",
+         "value": "2018"
+        },
+        {
+         "title": "2017",
+         "value": "2017"
+        },
+        {
+         "title": "更早",
+         "value": "2004"
+        }
+       ]
+      },
+      {
+       "name": "area",
+       "title": "地区",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "大陆",
+         "value": "大陆"
+        },
+        {
+         "title": "香港",
+         "value": "香港"
+        },
+        {
+         "title": "台湾",
+         "value": "台湾"
+        },
+        {
+         "title": "美国",
+         "value": "美国"
+        },
+        {
+         "title": "韩国",
+         "value": "韩国"
+        },
+        {
+         "title": "日本",
+         "value": "日本"
+        },
+        {
+         "title": "英国",
+         "value": "英国"
+        },
+        {
+         "title": "法国",
+         "value": "法国"
+        },
+        {
+         "title": "泰国",
+         "value": "泰国"
+        },
+        {
+         "title": "印度",
+         "value": "印度"
+        },
+        {
+         "title": "其他",
+         "value": "其他"
+        }
+       ]
+      },
+      {
+       "name": "sort",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "d_id",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "d_id"
+        },
+        {
+         "title": "最热",
+         "value": "d_hits"
+        },
+        {
+         "title": "推荐",
+         "value": "d_score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "短剧",
+     "functionName": "loadShort",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "year",
+       "title": "年份",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "2026",
+         "value": "2026"
+        },
+        {
+         "title": "2025",
+         "value": "2025"
+        },
+        {
+         "title": "2024",
+         "value": "2024"
+        },
+        {
+         "title": "2023",
+         "value": "2023"
+        },
+        {
+         "title": "2022",
+         "value": "2022"
+        },
+        {
+         "title": "2021",
+         "value": "2021"
+        },
+        {
+         "title": "2020",
+         "value": "2020"
+        },
+        {
+         "title": "2019",
+         "value": "2019"
+        },
+        {
+         "title": "2018",
+         "value": "2018"
+        },
+        {
+         "title": "2017",
+         "value": "2017"
+        },
+        {
+         "title": "更早",
+         "value": "2004"
+        }
+       ]
+      },
+      {
+       "name": "area",
+       "title": "地区",
+       "type": "enumeration",
+       "value": "0",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": "0"
+        },
+        {
+         "title": "大陆",
+         "value": "大陆"
+        },
+        {
+         "title": "香港",
+         "value": "香港"
+        },
+        {
+         "title": "台湾",
+         "value": "台湾"
+        },
+        {
+         "title": "美国",
+         "value": "美国"
+        },
+        {
+         "title": "韩国",
+         "value": "韩国"
+        },
+        {
+         "title": "日本",
+         "value": "日本"
+        },
+        {
+         "title": "英国",
+         "value": "英国"
+        },
+        {
+         "title": "法国",
+         "value": "法国"
+        },
+        {
+         "title": "泰国",
+         "value": "泰国"
+        },
+        {
+         "title": "印度",
+         "value": "印度"
+        },
+        {
+         "title": "其他",
+         "value": "其他"
+        }
+       ]
+      },
+      {
+       "name": "sort",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "d_id",
+       "enumOptions": [
+        {
+         "title": "最新",
+         "value": "d_id"
+        },
+        {
+         "title": "最热",
+         "value": "d_hits"
+        },
+        {
+         "title": "推荐",
+         "value": "d_score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "加载播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.jianpian.tut",
+   "title": "影视 - 荐片",
+   "description": "荐片：电影/电视剧/动漫/短剧/综艺，搜索与多线路播放 | t.me/nostremby",
+   "logo": "",
+   "version": "1.0.7",
+   "file": "forward.jianpian.tut.js",
+   "modules": [
+    {
+     "title": "推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "电影",
+     "functionName": "loadMovie",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "电视剧",
+     "functionName": "loadTv",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadAnime",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "短剧",
+     "functionName": "loadShort",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "综艺",
+     "functionName": "loadVariety",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.hanju84.tut",
+   "title": "影视 - 韩剧巴士",
+   "description": "韩剧 | t.me/nostremby",
+   "logo": "https://www.hanju84.cc/favicon.ico",
+   "version": "1.1.0",
+   "file": "forward.hanju84.tut.js",
+   "modules": [
+    {
+     "title": "首页推荐",
+     "functionName": "loadHome",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "韩剧",
+     "functionName": "loadHj",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "sub",
+       "title": "子类",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": ""
+        },
+        {
+         "title": "韩国剧",
+         "value": "16"
+        },
+        {
+         "title": "国产剧",
+         "value": "12"
+        },
+        {
+         "title": "香港剧",
+         "value": "13"
+        },
+        {
+         "title": "日本剧",
+         "value": "15"
+        },
+        {
+         "title": "欧美剧",
+         "value": "17"
+        },
+        {
+         "title": "泰国剧",
+         "value": "19"
+        }
+       ]
+      },
+      {
+       "name": "by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "默认",
+         "value": ""
+        },
+        {
+         "title": "最近更新",
+         "value": "time"
+        },
+        {
+         "title": "最多播放",
+         "value": "hits"
+        },
+        {
+         "title": "最好评",
+         "value": "score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "韩国电影",
+     "functionName": "loadMovie",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "sub",
+       "title": "类型",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": ""
+        },
+        {
+         "title": "剧情片",
+         "value": "10"
+        },
+        {
+         "title": "喜剧片",
+         "value": "6"
+        },
+        {
+         "title": "动作片",
+         "value": "5"
+        },
+        {
+         "title": "爱情片",
+         "value": "7"
+        },
+        {
+         "title": "恐怖片",
+         "value": "9"
+        },
+        {
+         "title": "科幻片",
+         "value": "8"
+        },
+        {
+         "title": "纪录片",
+         "value": "22"
+        },
+        {
+         "title": "动画片",
+         "value": "33"
+        }
+       ]
+      },
+      {
+       "name": "by",
+       "title": "排序",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "默认",
+         "value": ""
+        },
+        {
+         "title": "最近更新",
+         "value": "time"
+        },
+        {
+         "title": "最多播放",
+         "value": "hits"
+        },
+        {
+         "title": "最好评",
+         "value": "score"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "综艺",
+     "functionName": "loadZy",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "sub",
+       "title": "子类",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": ""
+        },
+        {
+         "title": "日韩综艺",
+         "value": "25"
+        },
+        {
+         "title": "内地综艺",
+         "value": "23"
+        },
+        {
+         "title": "港台综艺",
+         "value": "24"
+        },
+        {
+         "title": "欧美综艺",
+         "value": "26"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadDm",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      },
+      {
+       "name": "sub",
+       "title": "子类",
+       "type": "enumeration",
+       "value": "",
+       "enumOptions": [
+        {
+         "title": "全部",
+         "value": ""
+        },
+        {
+         "title": "日韩动漫",
+         "value": "30"
+        },
+        {
+         "title": "国产动漫",
+         "value": "28"
+        },
+        {
+         "title": "欧美动漫",
+         "value": "31"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "理论片",
+     "functionName": "loadLl",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "短剧",
+     "functionName": "loadDj",
+     "type": "",
+     "params": [
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "播放资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.quanpan.rex",
+   "title": "网盘 - 全盘搜索",
+   "description": "全盘影视搜索，支持夸克、百度、UC、115、123、移动、天翼、迅雷网盘及外挂字幕。",
+   "logo": "",
+   "version": "2.2.6",
+   "file": "forward.quanpan.rex.js",
+   "modules": [
+    {
+     "title": "搜索网盘资源（单页）",
+     "functionName": "search",
+     "type": "",
+     "params": [
+      {
+       "name": "keyword",
+       "title": "关键词",
+       "type": "input"
+      }
+     ]
+    },
+    {
+     "title": "刷新网盘目录缓存",
+     "functionName": "clearRexCatalogCache",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "加载资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "forward.pansou.tut",
+   "title": "网盘 - 盘搜",
+   "description": "盘搜多网盘资源搜索 | t.me/nostremby",
+   "logo": "",
+   "version": "2.0.5",
+   "file": "forward.pansou.tut.js",
+   "modules": [
+    {
+     "title": "搜索网盘资源",
+     "functionName": "search",
+     "type": "",
+     "params": [
+      {
+       "name": "keyword",
+       "title": "关键词",
+       "type": "input"
+      }
+     ]
+    },
+    {
+     "title": "刷新目录缓存",
+     "functionName": "clearRexCatalogCache",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "加载资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "bus.muou",
+   "title": "网盘 · 木偶",
+   "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+   "logo": "",
+   "version": "2.2.11",
+   "file": "bus.muou.js",
+   "modules": [
+    {
+     "title": "电影",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "1"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "剧集",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "2"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "3"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "综艺",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "29"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "纪录片",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "4"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "当前域名",
+     "functionName": "panDomainStatus",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "刷新网盘目录缓存",
+     "functionName": "clearRexCatalogCache",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "加载资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "bus.wogg",
+   "title": "网盘 · 玩偶",
+   "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+   "logo": "",
+   "version": "2.2.11",
+   "file": "bus.wogg.js",
+   "modules": [
+    {
+     "title": "电影",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "1"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "剧集",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "2"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "3"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "综艺",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "4"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "短剧",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "5"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "当前域名",
+     "functionName": "panDomainStatus",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "刷新网盘目录缓存",
+     "functionName": "clearHuajuanCache",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "加载资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "bus.drive.accounts",
+   "title": "网盘 · 通用配置",
+   "description": "共享网盘配置。光鸭、移动、天翼、迅雷用于全盘搜索和 TG，默认关闭。搜索“保存账号”生效。",
+   "logo": "",
+   "version": "2.2.11",
+   "file": "bus.drive.accounts.js",
+   "modules": [
+    {
+     "title": "保存／更新共享配置",
+     "functionName": "saveAccounts",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "清除转存数据（含对应回收站）",
+     "functionName": "clearTransferData",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "账号配置状态",
+     "functionName": "accountStatus",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "夸克网盘账号连接测试",
+     "functionName": "testDriveConnectionQuark",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "百度网盘账号连接测试",
+     "functionName": "testDriveConnectionBaidu",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "115网盘账号连接测试",
+     "functionName": "testDriveConnection115",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "光鸭网盘账号连接测试",
+     "functionName": "testDriveConnectionGuangya",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "天翼网盘账号连接测试",
+     "functionName": "testDriveConnectionTianyi",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "迅雷网盘账号连接测试",
+     "functionName": "testDriveConnectionXunlei",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "UC网盘免登录连接检测",
+     "functionName": "testDriveConnectionUc",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "123网盘账号连接测试",
+     "functionName": "testDriveConnection123",
+     "type": "list",
+     "params": []
+    },
+    {
+     "title": "移动网盘免登录连接检测",
+     "functionName": "testDriveConnectionYidong",
+     "type": "list",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "bus.huajuan",
+   "title": "网盘 · 花卷",
+   "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+   "logo": "",
+   "version": "2.2.11",
+   "file": "bus.huajuan.js",
+   "modules": [
+    {
+     "title": "高帧",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "22"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "电影",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "1"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "剧集",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "2"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "3"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "AI短剧",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "23"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "综艺",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "21"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "刷新网盘目录缓存",
+     "functionName": "clearHuajuanCache",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "加载资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "bus.tg-channels",
+   "title": "网盘 · TG 频道",
+   "description": "提取 Telegram 频道影视资源，支持网盘播放。",
+   "logo": "",
+   "version": "2.2.12",
+   "file": "bus.tg-channels.js",
+   "modules": [
+    {
+     "title": "频道 1",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "1"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 2",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "2"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 3",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "3"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 4",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "4"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 5",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "5"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 6",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "6"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 7",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "7"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 8",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "8"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 9",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "9"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "频道 10",
+     "functionName": "loadChannel",
+     "type": "",
+     "params": [
+      {
+       "name": "channelIndex",
+       "title": "频道",
+       "type": "constant",
+       "value": "10"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "刷新网盘目录缓存",
+     "functionName": "clearRexCatalogCache",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "加载资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  },
+  {
+   "id": "bus.woniu",
+   "title": "网盘 · 蜗牛",
+   "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+   "logo": "",
+   "version": "2.2.12",
+   "file": "bus.woniu.js",
+   "modules": [
+    {
+     "title": "电影",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "1"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "剧集",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "2"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "动漫",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "4"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "综艺",
+     "functionName": "loadCategory",
+     "type": "",
+     "params": [
+      {
+       "name": "categoryId",
+       "title": "分类",
+       "type": "constant",
+       "value": "3"
+      },
+      {
+       "name": "page",
+       "title": "页码",
+       "type": "page"
+      }
+     ]
+    },
+    {
+     "title": "刷新网盘目录缓存",
+     "functionName": "clearRexCatalogCache",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "115网盘诊断",
+     "functionName": "load115Diagnostics",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "网站诊断",
+     "functionName": "loadDiagnostics",
+     "type": "",
+     "params": []
+    },
+    {
+     "title": "加载资源",
+     "functionName": "loadResource",
+     "type": "stream",
+     "params": []
+    }
+   ],
+   "err": ""
+  }
+ ]
+}
