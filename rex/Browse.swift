@@ -3,8 +3,8 @@ import UIKit
 
 final class BrowseViewController: UIViewController, UICollectionViewDataSource, UICollectionViewDelegateFlowLayout, UIScrollViewDelegate {
     let source: Source
-    private var session: ModuleSession?
-    private var modules: [[String: Any]] = []
+    private var provider: Provider?
+    private var modules: [Section] = []
     private var selected = 0
     private var items: [MediaItem] = []
     private var page = 1
@@ -87,9 +87,10 @@ final class BrowseViewController: UIViewController, UICollectionViewDataSource, 
     private func setup() async {
         spinner.startAnimating()
         do {
-            let s = try SessionPool.shared.session(source)
-            session = s
-            modules = s.browseModules
+            let p = try SessionPool.shared.provider(source)
+            provider = p
+            await p.prepare()
+            modules = p.sections
             buildChips()
             await load(reset: true)
         } catch {
@@ -102,7 +103,7 @@ final class BrowseViewController: UIViewController, UICollectionViewDataSource, 
         chipStack.arrangedSubviews.forEach { $0.removeFromSuperview() }
         for (i, m) in modules.enumerated() {
             let b = UIButton(type: .system)
-            b.setTitle((m["title"] as? String) ?? "列表", for: .normal)
+            b.setTitle(m.title.isEmpty ? "列表" : m.title, for: .normal)
             b.titleLabel?.font = F.semi(13)
             b.contentEdgeInsets = UIEdgeInsets(top: 0, left: 14, bottom: 0, right: 14)
             b.layer.cornerRadius = 16
@@ -136,7 +137,7 @@ final class BrowseViewController: UIViewController, UICollectionViewDataSource, 
     }
 
     private func load(reset: Bool) async {
-        guard let session, modules.indices.contains(selected) else {
+        guard let provider, modules.indices.contains(selected) else {
             spinner.stopAnimating(); return
         }
         if loading { return }
@@ -146,7 +147,7 @@ final class BrowseViewController: UIViewController, UICollectionViewDataSource, 
         do {
             let mod = modules[selected]
             let p = page
-            let rows = try await session.list(module: mod, page: p)
+            let rows = try await provider.list(section: mod, page: p)
             if reset { items = rows } else { items += rows }
             if rows.isEmpty || rows.count < 6 { noMore = true }
             page += 1

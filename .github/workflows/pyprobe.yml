@@ -1,25 +1,48 @@
-name: PyProbe
+name: PyProbe2
 on:
   workflow_dispatch:
 jobs:
   probe:
     runs-on: macos-15
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
-      - name: Download
+      - uses: actions/checkout@v4
+      - name: Download+inspect
+        run: |
+          set -e
+          curl -sL -o py.tar.gz "https://github.com/beeware/Python-Apple-support/releases/download/3.15-b3/Python-3.15-iOS-support.b3.tar.gz"
+          mkdir -p py && tar xzf py.tar.gz -C py
+          echo "=== framework ==="
+          find py/Python.xcframework/ios-arm64/Python.framework -maxdepth 2 | head -30
+          echo "=== file type ==="
+          file py/Python.xcframework/ios-arm64/Python.framework/Python || true
+          echo "=== stdlib dir ==="
+          ls py/Python.xcframework/lib/python3.15 | head -25
+          echo "=== stdlib size ==="
+          du -sh py/Python.xcframework/lib/python3.15
+          echo "=== lib-arm64 ==="
+          ls py/Python.xcframework/ios-arm64/lib-arm64 | head
+          echo "=== testbed app ==="
+          ls -la py/testbed/iOSTestbed/app | head
+          echo "=== testbed pbxproj python refs ==="
+          grep -n "Python\|python-stdlib\|Frameworks" py/testbed/iOSTestbed.xcodeproj/project.pbxproj | head -30
+      - name: Try link
         run: |
           set -x
-          curl -sL -o py.tar.gz "https://github.com/beeware/Python-Apple-support/releases/download/3.15-b3/Python-3.15-iOS-support.b3.tar.gz"
-          ls -la py.tar.gz
-          tar tzf py.tar.gz | head -60
-          echo "--- total entries:"
-          tar tzf py.tar.gz | wc -l
-      - name: Extract
-        run: |
-          mkdir py && tar xzf py.tar.gz -C py
-          find py -maxdepth 3 | head -40
-          echo "=== xcframework plist ==="
-          find py -name "Info.plist" -path "*xcframework*" -exec cat {} \; | head -60
-          echo "=== libs ==="
-          find py -name "*.a" | head -20
-          find py -name "Python.h" | head -5
+          SDK=$(xcrun --sdk iphoneos --show-sdk-path)
+          mkdir -p t && cat > t/main.swift <<'SW'
+          import Foundation
+          typealias Init = @convention(c) () -> Void
+          typealias Run = @convention(c) (UnsafePointer<CChar>) -> Int32
+          if let p = dlsym(UnsafeMutableRawPointer(bitPattern: -2), "Py_Initialize") {
+              let f = unsafeBitCast(p, to: Init.self); f(); print("python inited")
+              if let q = dlsym(UnsafeMutableRawPointer(bitPattern: -2), "PyRun_SimpleString") {
+                  let g = unsafeBitCast(q, to: Run.self)
+                  _ = "print(1+1)".withCString { g($0) }
+              }
+          }
+          SW
+          R=py/Python.xcframework/ios-arm64
+          xcrun --sdk iphoneos swiftc -target arm64-apple-ios15.0 -sdk "$SDK" -swift-version 5 t/main.swift -o t/out \
+            -F "$R" -framework Python -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip 2>&1 | tail -30
+          ls -la t/out && otool -L t/out | head -10

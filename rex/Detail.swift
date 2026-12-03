@@ -19,7 +19,7 @@ final class DetailViewController: UIViewController {
     private let epStack = UIStackView()
     private let spinner = makeSpinner()
     private var detail: DetailData?
-    private var session: ModuleSession?
+    private var provider: Provider?
     private var firstEpisode: Episode?
 
     init(source: Source, link: String, fallbackTitle: String, fallbackCover: String) {
@@ -161,8 +161,8 @@ final class DetailViewController: UIViewController {
     private func load() async {
         spinner.startAnimating()
         do {
-            let s = try SessionPool.shared.session(source)
-            session = s
+            let s = try SessionPool.shared.provider(source)
+            provider = s
             let d = try await s.detail(link: link)
             detail = d
             spinner.stopAnimating()
@@ -240,7 +240,7 @@ final class DetailViewController: UIViewController {
             startPlay(url: direct, headers: headers, title: title)
             return
         }
-        guard let s = session else { return }
+        guard let s = provider else { return }
         spinner.startAnimating()
         Task {
             do {

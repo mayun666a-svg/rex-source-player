@@ -80,8 +80,8 @@ final class SearchViewController: UIViewController, UICollectionViewDataSource, 
                     for s in batch {
                         group.addTask { @MainActor in
                             do {
-                                let session = try SessionPool.shared.session(s)
-                                let items = try await session.search(keyword: q)
+                                let provider = try SessionPool.shared.provider(s)
+                                let items = try await provider.search(q)
                                 return (s, items)
                             } catch {
                                 return (s, [])
