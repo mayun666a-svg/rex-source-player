@@ -8,6 +8,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
+echo "== 解析器离线测试 =="
+swiftc -O tests/parser_main.swift -o /tmp/rex_parser_test
+/tmp/rex_parser_test
+
 PY_URL="https://github.com/beeware/Python-Apple-support/releases/download/3.15-b3/Python-3.15-iOS-support.b3.tar.gz"
 
 if [ "${NO_PY:-0}" != "1" ] && [ ! -d "py/Python.xcframework/ios-arm64/Python.framework" ]; then
