@@ -64,6 +64,7 @@ final class RemoteImageView: UIImageView {
         backgroundColor = Palette.card
     }
     required init?(coder: NSCoder) { fatalError() }
+    convenience init() { self.init(frame: .zero) }
 
     func setURL(_ url: String) {
         guard url != current else { return }
