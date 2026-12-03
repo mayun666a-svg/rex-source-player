@@ -4,6 +4,7 @@ on:
 jobs:
   build:
     runs-on: macos-14
+    if: ${{ !cancelled() }}
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
