@@ -7,25 +7,41 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: Show toolchain
+
+      - name: Setup
         run: |
-          set -x
-          xcodebuild -version
-          swiftc --version
-          df -h /
-          echo "runner=$RUNNER_NAME"
+          chmod +x build_mac.sh build.sh
+          echo "== 网络诊断 =="
+          for i in 1 2 3; do
+            curl -sS -o /dev/null -w "github-release: %{http_code} %{time_total}s\n" -I "https://github.com/beeware/Python-Apple-support/releases/download/3.15-b3/Python-3.15-iOS-support.b3.tar.gz" && break
+            sleep 10
+          done
+          curl -sS -o /dev/null -w "apple: %{http_code}\n" -I https://apple.com || true
+
       - name: Fetch CPython for iOS
         run: |
-          set -e
-          curl -sL -o py.tar.gz "https://github.com/beeware/Python-Apple-support/releases/download/3.15-b3/Python-3.15-iOS-support.b3.tar.gz"
-          mkdir -p py
-          tar xzf py.tar.gz -C py
-          rm -f py.tar.gz
+          set -eu
+          url="https://github.com/beeware/Python-Apple-support/releases/download/3.15-b3/Python-3.15-iOS-support.b3.tar.gz"
+          # 断点续传 + 多重试：runner 到 GitHub Releases CDN 偶发 TLS 断流
+          for attempt in 1 2 3 4 5 6 7 8; do
+            curl -fL --retry 3 --retry-delay 5 --retry-all-errors --connect-timeout 30 \
+                 -C - --max-time 900 -o py.tar.gz "$url" && break
+            echo "download attempt $attempt failed (size=$(stat -f%z py.tar.gz 2>/dev/null || echo 0))"
+            sleep 15
+          done
+          test -s py.tar.gz
+          echo "py.tar.gz = $(stat -f%z py.tar.gz) bytes"
+          mkdir -p py && tar xzf py.tar.gz -C py && rm -f py.tar.gz
           ls py
-      - name: Build
+
+      - name: Parser tests
         run: |
-          chmod +x build.sh
-          ./build.sh
+          swiftc -O tests/parser_main.swift -o /tmp/parser_test
+          /tmp/parser_test
+
+      - name: Build IPA
+        run: ./build.sh
+
       - name: Verify
         run: |
           file Payload/Rex.app/Rex
@@ -33,7 +49,7 @@ jobs:
           test -f Payload/Rex.app/python/lib/python3.15/os.py
           otool -L Payload/Rex.app/Rex | head -12
           ls -la Rex-1.0.0.ipa
-          unzip -l Rex-1.0.0.ipa | tail -5
+
       - uses: actions/upload-artifact@v4
         with:
           name: Rex-ipa

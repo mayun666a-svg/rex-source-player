@@ -1,0 +1,32 @@
+# Cirrus CI —— 免费 macOS 构建（开源仓库每月 100 分钟 macOS 额度）
+# 接入：https://cirrus-ci.com → 用 GitHub 登录 → 授权本仓库 → 在仓库根目录放这个文件 → push 一次
+# 也可以直接在 Cirrus 页面点 "Trigger a new build"
+#
+# 说明：
+#  - 产物 Rex-1.0.0.ipa 会作为 artifact 挂在这轮构建页面上，可直接下载
+#  - 不内嵌 CPython 时用 NO_PY=1（约 2 分钟）；完整包首次需下载 40MB CPython，约 8 分钟
+macos_task:
+  macos_instance:
+    image: ghcr.io/cirruslabs/macos-runner:sonoma
+  timeout_in: 45m
+  parse_script:
+    - xcodebuild -version
+    - swiftc --version
+  env:
+    WITHOUT_PY: "0"
+  test_script:
+    - swiftc -O tests/parser_main.swift -o /tmp/parser_test
+    - /tmp/parser_test
+  build_script:
+    - chmod +x build_mac.sh build.sh
+    - if [ "$WITHOUT_PY" = "1" ]; then NO_PY=1 ./build_mac.sh; else ./build_mac.sh; fi
+  ipa_artifacts:
+    path: "Rex-1.0.0.ipa"
+    type: application/octet-stream
+
+linux_task:
+  container:
+    image: swift:5.10
+  test_script:
+    - swiftc -O tests/parser_main.swift -o /tmp/parser_test
+    - /tmp/parser_test
