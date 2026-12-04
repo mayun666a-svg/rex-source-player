@@ -37,10 +37,12 @@ workflows:
           fi
           echo "SHA256:"; shasum -a 256 Rex-1.0.0.ipa
           SIZE=$(wc -c < Rex-1.0.0.ipa)
-          echo "IPA 大小: $SIZE 字节"
-          if [ "$WITHOUT_PY" != "1" ] && [ "$SIZE" -lt 60000000 ]; then
-            echo "!!!!! 包体过小（$SIZE），说明 CPython 没打进去，构建失败"
+          echo "IPA 大小：$SIZE 字节"
+          # Python 树已解压约 49MB；zip 后正常应在 13MB 以上（std 库与 .so 压缩率高）
+          if [ "$WITHOUT_PY" != "1" ] && [ "$SIZE" -lt 12000000 ]; then
+            echo "!!!!! 包体过小（$SIZE 字节），CPython 未被打包"
             exit 25
           fi
+          echo "OK 包体校验通过（含 CPython）"
     artifacts:
       - Rex-1.0.0.ipa
