@@ -95,6 +95,7 @@ final class PyRuntime {
     }
 }
 
+@MainActor
 final class PyProvider: Provider {
     let source: Source
     private var classes: [(String, String)] = []

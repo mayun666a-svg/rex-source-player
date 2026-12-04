@@ -2,6 +2,7 @@
 import Foundation
 import UIKit
 
+@MainActor
 protocol Provider: AnyObject {
     var source: Source { get }
     var sections: [Section] { get }
@@ -18,6 +19,7 @@ extension Provider {
 
 // MARK: - JS（ForwardWidget / WidgetMetadata / WeBox）
 
+@MainActor
 final class JSProvider: Provider {
     let source: Source
     private let runtime: JSRuntime
@@ -166,6 +168,7 @@ enum Net {
 
 // MARK: - 苹果CMS / JSON 接口源
 
+@MainActor
 final class CMSProvider: Provider {
     let source: Source
     let api: String
@@ -257,6 +260,7 @@ final class CMSProvider: Provider {
 
 // MARK: - m3u / txt 播放列表
 
+@MainActor
 final class PlaylistProvider: Provider {
     let source: Source
     private var groups: [(String, [Episode])] = []

@@ -29,7 +29,7 @@ fi
 chmod +x build.sh
 set +e
 ./build.sh
-rc=$?
+rc=$? || true
 set -e
 if [ "$rc" -ne 0 ]; then
   echo "==== 编译失败（rc=$rc），最近的 error 行： ===="
