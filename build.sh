@@ -80,6 +80,13 @@ ls -la "$APP/python/lib/python3.15/lib-dynload/" 2>/dev/null | head -3
 echo "--- 可执行文件链接 ---"
 otool -L "$APP/Rex" | head -5
 
+# 硬校验：用了 Python 就必须有 Python.framework 和标准库
+if [ -n "$LINK_FLAGS" ]; then
+  [ -f "$APP/Frameworks/Python.framework/Python" ] || { echo "!!!!! Python.framework 缺失，拒绝打包"; exit 31; }
+  [ -f "$APP/python/lib/python3.15/os.py" ] || { echo "!!!!! 标准库缺失，拒绝打包"; exit 32; }
+  du -sh "$APP/Frameworks/Python.framework" "$APP/python/lib/python3.15"
+fi
+
 zip -qry Rex-1.0.0.ipa Payload
 ls -la Rex-1.0.0.ipa
 du -sh "$APP"

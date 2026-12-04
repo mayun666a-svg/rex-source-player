@@ -36,5 +36,11 @@ workflows:
             ./build_mac.sh
           fi
           echo "SHA256:"; shasum -a 256 Rex-1.0.0.ipa
+          SIZE=$(wc -c < Rex-1.0.0.ipa)
+          echo "IPA 大小: $SIZE 字节"
+          if [ "$WITHOUT_PY" != "1" ] && [ "$SIZE" -lt 60000000 ]; then
+            echo "!!!!! 包体过小（$SIZE），说明 CPython 没打进去，构建失败"
+            exit 25
+          fi
     artifacts:
       - Rex-1.0.0.ipa
