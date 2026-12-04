@@ -3,6 +3,7 @@ import Foundation
 import JavaScriptCore
 import CryptoKit
 import AVFoundation
+import AVKit
 import UIKit
 
 // MARK: - 桥接请求
@@ -292,7 +293,7 @@ final class JSRuntime {
         ctx.setObject(syncFn as AnyObject, forKeyedSubscript: "__nativeSync" as NSString)
 
         let asyncFn: @convention(block) (String) -> JSValue = { [weak self] raw in
-            guard let self else { return JSValue(newPromiseIn: JSContext()!) }
+            guard let self else { return JSValue(undefinedIn: self.ctx) }
             let key = "p" + UUID().uuidString.replacingOccurrences(of: "-", with: "")
             let promise = self.ctx.evaluateScript(
                 "globalThis.__rsv=globalThis.__rsv||{};new Promise(function(res,rej){__rsv[\(jsQuote(key))]={res:res,rej:rej}})"
@@ -380,7 +381,6 @@ final class PlayerViewController: AVPlayerViewController {
     static func present(url: String, headers: [String: String] = [:], title: String = "", from vc: UIViewController) {
         guard let u = URL(string: url) else { return }
         let v = PlayerViewController()
-        v.entersFullScreenWhenPlaybackBegins = true
         var opts: [String: Any] = [:]
         if !headers.isEmpty { opts["AVURLAssetHTTPHeaderFieldsKey"] = headers }
         let asset = AVURLAsset(url: u, options: opts)
