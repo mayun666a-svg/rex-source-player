@@ -30,7 +30,7 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
         let text = target.isEmpty ? url.absoluteString : target
         DispatchQueue.main.async {
             guard let root = self.window?.rootViewController as? RootViewController else { return }
-            root.tabBar.selectedIndex = 2
+            root.selectedIndex = 2
             root.importSheet(prefill: text)
         }
         return true
