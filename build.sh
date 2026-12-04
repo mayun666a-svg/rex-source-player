@@ -64,6 +64,8 @@ fi
 
 # ---------- 编译 ----------
 # shellcheck disable=SC2086
+echo "== SDK: $SDK =="
+echo "== 编译 =="
 xcrun --sdk iphoneos swiftc -target arm64-apple-ios17.0 -sdk "$SDK" -swift-version 5 -O \
   rex/*.swift -o "$APP/Rex" $LINK_FLAGS
 

@@ -16,7 +16,11 @@ PY_URL="https://github.com/beeware/Python-Apple-support/releases/download/3.15-b
 
 if [ "${NO_PY:-0}" != "1" ] && [ ! -d "py/Python.xcframework/ios-arm64/Python.framework" ]; then
   echo "== 下载 CPython for iOS（约 40MB，首次较慢）=="
-  curl -fL --retry 3 -o py.tar.gz "$PY_URL"
+  for i in 1 2 3 4 5 6; do
+    curl -fL --retry 3 --retry-delay 5 --retry-all-errors --connect-timeout 30 -C - --max-time 900 -o py.tar.gz "$PY_URL" && break
+    echo "下载失败，第 $i 次重试..." ; sleep 10
+  done
+  test -s py.tar.gz || { echo "CPython 下载失败，改出精简包"; export NO_PY=1; }
   mkdir -p py
   tar xzf py.tar.gz -C py
   rm -f py.tar.gz
