@@ -292,8 +292,9 @@ final class JSRuntime {
         let syncFn: @convention(block) (String) -> String? = { [weak self] raw in self?.sync.run(raw) }
         ctx.setObject(syncFn as AnyObject, forKeyedSubscript: "__nativeSync" as NSString)
 
+        let fallbackCtx = ctx
         let asyncFn: @convention(block) (String) -> JSValue = { [weak self] raw in
-            guard let self else { return JSValue(undefinedIn: self.ctx) }
+            guard let self else { return JSValue(undefinedIn: fallbackCtx) }
             let key = "p" + UUID().uuidString.replacingOccurrences(of: "-", with: "")
             let promise = self.ctx.evaluateScript(
                 "globalThis.__rsv=globalThis.__rsv||{};new Promise(function(res,rej){__rsv[\(jsQuote(key))]={res:res,rej:rej}})"
