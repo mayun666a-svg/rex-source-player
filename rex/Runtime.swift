@@ -283,16 +283,16 @@ final class JSRuntime {
     private var runtimeLoaded = false
 
     init(namespace: String) {
-        ctx = JSContext()!
+        ctx = JSContext() ?? JSContext()!
         sync = SyncBridge(ns: namespace)
         ctx.exceptionHandler = { [weak self] _, e in
             self?.lastError = e?.toString() ?? "未知脚本错误"
         }
         let syncFn: @convention(block) (String) -> String? = { [weak self] raw in self?.sync.run(raw) }
-        ctx.setObject(syncFn, forKeyedSubscript: "__nativeSync" as NSString)
+        ctx.setObject(syncFn as AnyObject, forKeyedSubscript: "__nativeSync" as NSString)
 
         let asyncFn: @convention(block) (String) -> JSValue = { [weak self] raw in
-            guard let self else { return JSValue(undefinedIn: JSContext()) }
+            guard let self else { return JSValue(newPromiseIn: JSContext()!) }
             let key = "p" + UUID().uuidString.replacingOccurrences(of: "-", with: "")
             let promise = self.ctx.evaluateScript(
                 "globalThis.__rsv=globalThis.__rsv||{};new Promise(function(res,rej){__rsv[\(jsQuote(key))]={res:res,rej:rej}})"
@@ -308,16 +308,16 @@ final class JSRuntime {
             }
             return promise
         }
-        ctx.setObject(asyncFn, forKeyedSubscript: "__nativeAsync" as NSString)
+        ctx.setObject(asyncFn as AnyObject, forKeyedSubscript: "__nativeAsync" as NSString)
 
         let logFn: @convention(block) (String) -> Void = { s in print("[js]", s) }
-        ctx.setObject(logFn, forKeyedSubscript: "__nativeLog" as NSString)
+        ctx.setObject(logFn as AnyObject, forKeyedSubscript: "__nativeLog" as NSString)
 
         let cryptoRes = Self.resource("cryptojs")
         let htmlRes = Self.resource("cheerio")
         for (hook, src) in [("__nativeCryptoResource", cryptoRes), ("__nativeHtmlResource", htmlRes), ("__nativeCheerioResource", htmlRes)] {
             let fn: @convention(block) (String) -> String = { _ in src }
-            ctx.setObject(fn, forKeyedSubscript: hook as NSString)
+            ctx.setObject(fn as AnyObject, forKeyedSubscript: hook as NSString)
         }
     }
 
