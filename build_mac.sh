@@ -30,7 +30,7 @@ chmod +x build.sh
 rc=0
 ./build.sh || rc=$?
 if [ "$rc" -ne 0 ]; then
-  echo "==== 编译失败（rc=$rc），最近的 error 行： ===="
+  echo "==== 编译失败（rc=${rc:-0}） ===="
   echo "请把上面 Build IPA 步骤的完整日志发给开发者"
   exit "$rc"
 fi

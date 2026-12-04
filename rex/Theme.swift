@@ -151,7 +151,6 @@ final class SectionHeader: UICollectionReusableView {
     let chevron = UIImageView(image: UIImage(systemName: "chevron.right"))
     override init(frame: CGRect) {
         super.init(frame: frame)
-        label.text = text
         label.font = F.bold(19)
         label.textColor = Palette.text
         label.translatesAutoresizingMaskIntoConstraints = false
