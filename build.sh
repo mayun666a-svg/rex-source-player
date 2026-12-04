@@ -70,6 +70,16 @@ xcrun --sdk iphoneos swiftc -target arm64-apple-ios17.0 -sdk "$SDK" -swift-versi
   rex/*.swift -o "$APP/Rex" $LINK_FLAGS
 
 codesign --force --sign - "$APP"
+
+echo "== 体积审计 =="
+du -sh "$APP" "$APP/Frameworks" "$APP/python" "$APP/modules" "$APP/runtime" "$APP/pyshim" 2>/dev/null
+echo "--- 关键文件 ---"
+ls -la "$APP/Frameworks/Python.framework/Python" 2>/dev/null || echo "!!! Python.framework/Python 缺失"
+ls -la "$APP/python/lib/python3.15/os.py" 2>/dev/null || echo "!!! 标准库 os.py 缺失"
+ls -la "$APP/python/lib/python3.15/lib-dynload/" 2>/dev/null | head -3
+echo "--- 可执行文件链接 ---"
+otool -L "$APP/Rex" | head -5
+
 zip -qry Rex-1.0.0.ipa Payload
 ls -la Rex-1.0.0.ipa
 du -sh "$APP"
